@@ -41,9 +41,10 @@
   tags:
     - hardware
 
-- id: 10.21872/2026IISE_15835
-  tags:
-    - power networks
+# Not added yet: its DOI isn't active ("DOI Not Found"). Uncomment once it works.
+# - id: 10.21872/2026IISE_15835
+#   tags:
+#     - power networks
 
 - id: 10.1016/j.ohx.2024.e00619
   tags:

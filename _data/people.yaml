@@ -16,7 +16,10 @@
 #           look best. Leave out to use the placeholder.
 #   bio:    a sentence or two about them
 #   links:  (optional) email, orcid, github, linkedin, website - full web
-#           addresses, or just the address for email / the number for orcid
+#           addresses, or just the address for email / the number for orcid.
+#           Adding an ORCID (e.g. orcid: 0000-0002-8528-4449) also fills the
+#           person's Publications button with their newest and most cited
+#           papers, refreshed weekly from OpenAlex.
 #
 # To move someone to the alumni list, change their role to: alumni
 # ---------------------------------------------------------------------------

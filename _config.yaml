@@ -44,6 +44,7 @@ exclude:
   - vendor
   - .pages.yml
   - auto-cite
+  - person-pubs
   - old-pages/README.md
 
 # automatic citations: the "Auto Cite" GitHub Action reads _data/sources.yaml

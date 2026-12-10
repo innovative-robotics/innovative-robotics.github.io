@@ -88,27 +88,16 @@
 - id: openings
   type: text
   menu: Join Us
-  hidden: true   # change to false to show this section again
-  title: Open Positions
+  hidden: false   # change to true to hide this section
+  title: Join the Lab
   text: |
-    ### Student Researcher
+    Interested in finding out more about our research? Feel free to reach out. We are often hiring!
 
-    I am always open to giving students the opportunity to engage with robotics research. If you are an undergraduate or Master's student interested in robotics feel free to reach out.
-
-    - Willingness to learn new disciplines a must
-    - Experience with mechatronic systems a plus
-    - Experience programming a plus
-
-    ### PhD Student, Mechanical Engineering
-
-    We are looking for a new PhD student who is interested in developing novel robot hardware to explore new challenges.
-
-    - Willingness to learn new disciplines a must
-    - Experience with mechatronic systems a plus
-    - Experience programming a plus
-    - Fully-funded position
-
-    [Apply Now](https://www.njit.edu/admissions/how-apply-graduate-admissions)
+    Send an email with your resume attached, and tell us about your skills and research interests.
+  buttons:
+    - text: Email us
+      icon: fa-solid fa-envelope
+      url: "mailto:petras.swissler@njit.edu?subject=Joining%20the%20lab"
 
 - id: resources
   type: resources

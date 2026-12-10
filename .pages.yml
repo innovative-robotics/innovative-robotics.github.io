@@ -23,7 +23,7 @@ content:
         label: Group
         type: select
         options:
-          values: [pi, postdoc, phd, masters, undergrad, highschool, alumni]
+          values: [pi, postdoc, phd, masters, undergrad, highschool, highlighted, alumni]
       - { name: title, label: Title (shown under name), type: string }
       - { name: photo, label: Photo (square works best), type: image }
       - { name: bio, label: Bio, type: text }
@@ -46,7 +46,11 @@ content:
     list: true
     fields:
       - { name: id, label: DOI, type: string, required: true }
-      - { name: image, label: Image URL, type: string }
+      - name: image
+        label: Image (upload a picture, or paste a web address)
+        type: image
+        options:
+          path: images/publications
       - name: extra-links
         label: Extra links
         type: object

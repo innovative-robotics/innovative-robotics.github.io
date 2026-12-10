@@ -55,7 +55,7 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 0.5em; }
 .hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 800; letter-spacing: -0.02em; }
 .visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .thrust-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.thrust { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border-radius: var(--radius); padding: 18px 20px; }
+.thrust { background: var(--ink); border: 1px solid rgba(255,255,255,0.12); border-radius: var(--radius); padding: 20px 22px; box-shadow: 0 10px 30px rgba(0,0,0,0.25); }
 .thrust i { color: var(--red); background: #fff; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 0.95rem; margin-bottom: 10px; }
 .thrust h2 { font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
 .thrust p { margin: 0; color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.5; }

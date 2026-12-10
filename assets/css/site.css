@@ -51,8 +51,15 @@ h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 0.5em; }
 }
 
 /* ---------- hero ---------- */
-.hero { position: relative; min-height: 78vh; display: flex; align-items: center; color: #fff; padding: calc(var(--nav-h) + 60px) 0 80px; background: linear-gradient(100deg, rgba(20,33,61,0.92) 0%, rgba(20,33,61,0.75) 55%, rgba(20,33,61,0.35) 100%), var(--hero-image) center / cover no-repeat; }
+.hero { position: relative; display: flex; align-items: center; color: #fff; padding: calc(var(--nav-h) + 36px) 0 40px; background: linear-gradient(100deg, rgba(20,33,61,0.92) 0%, rgba(20,33,61,0.75) 55%, rgba(20,33,61,0.35) 100%), var(--hero-image) center / cover no-repeat; }
 .hero h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 800; letter-spacing: -0.02em; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.thrust-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.thrust { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.22); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); border-radius: var(--radius); padding: 18px 20px; }
+.thrust i { color: var(--red); background: #fff; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 0.95rem; margin-bottom: 10px; }
+.thrust h2 { font-size: 1.15rem; font-weight: 700; margin: 0 0 4px; }
+.thrust p { margin: 0; color: rgba(255,255,255,0.85); font-size: 0.95rem; line-height: 1.5; }
+@media (max-width: 860px) { .thrust-grid { grid-template-columns: 1fr; } }
 .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem; font-weight: 600; opacity: 0.85; margin: 0 0 1rem; }
 
 /* ---------- buttons ---------- */
@@ -85,11 +92,13 @@ main > section.section:nth-of-type(odd) { background: var(--paper-alt); }
 .feature-card p { color: var(--ink-soft); font-size: 0.95rem; margin: 0 0 0.8em; }
 
 .split { display: grid; grid-template-columns: 1fr 260px; gap: 48px; align-items: center; margin-bottom: 40px; }
+.split.no-image { grid-template-columns: 1fr; margin-bottom: 32px; }
 .split-image { width: 100%; max-height: 300px; object-fit: contain; justify-self: center; border-radius: var(--radius); }
 
 @media (max-width: 860px) {
   .intro-grid, .split, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
-  .split-image { max-width: 220px; }
+  .split.no-image { grid-template-columns: 1fr; margin-bottom: 32px; }
+.split-image { max-width: 220px; }
   .section { padding: 64px 0; }
 }
 

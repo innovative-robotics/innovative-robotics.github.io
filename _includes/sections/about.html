@@ -1,8 +1,19 @@
 {%- assign s = include.section -%}
 <section id="{{ s.id }}" class="hero" style="--hero-image: url('{{ site.banner | relative_url }}')">
   <div class="hero-inner container">
-    <p class="eyebrow">{{ site.title }} &middot; NJIT</p>
-    <h1>{{ s.title }}</h1>
+    <h1 class="visually-hidden">{{ s.title | default: site.title }}</h1>
+    <p class="eyebrow">Our research thrusts</p>
+    {%- if s.thrusts -%}
+      <div class="thrust-grid">
+        {%- for q in s.thrusts -%}
+          <article class="thrust">
+            <i class="{{ q.icon | default: 'fa-solid fa-lightbulb' }}"></i>
+            <h2>{{ q.title }}</h2>
+            <p>{{ q.question }}</p>
+          </article>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
     <div class="button-row">
       <a class="button button-primary" href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> {{ s.contact_button | default: "Get in touch" }}</a>
       <a class="button button-ghost" href="#research">Explore our research <i class="fa-solid fa-arrow-down"></i></a>

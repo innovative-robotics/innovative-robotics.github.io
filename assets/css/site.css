@@ -20,7 +20,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 8px); }
 body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--paper); line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; display: block; margin-inline: auto; }
 a { color: var(--red); text-decoration: none; }
 a:hover { text-decoration: underline; }
 h1, h2, h3, h4 { line-height: 1.2; margin: 0 0 0.5em; }
@@ -85,7 +85,7 @@ main > section.section:nth-of-type(odd) { background: var(--paper-alt); }
 .feature-card p { color: var(--ink-soft); font-size: 0.95rem; margin: 0 0 0.8em; }
 
 .split { display: grid; grid-template-columns: 1fr 260px; gap: 48px; align-items: center; margin-bottom: 40px; }
-.split-image { width: 100%; border-radius: var(--radius); }
+.split-image { width: 100%; max-height: 300px; object-fit: contain; justify-self: center; border-radius: var(--radius); }
 
 @media (max-width: 860px) {
   .intro-grid, .split, .contact-grid { grid-template-columns: 1fr; gap: 32px; }

@@ -22,11 +22,19 @@
         {%- assign members = site.data.people | where: "role", role.id -%}
         {%- if members.size > 0 -%}
           <h3 class="group-title">{{ role.heading }}</h3>
-          <ul class="alumni-list">
+          <div class="highlight-grid">
             {%- for p in members -%}
-              <li><strong>{{ p.name }}</strong><span>{{ p.title }}</span></li>
+              <article class="highlight">
+                <h4>{{ p.name }}</h4>
+                {%- if p.years -%}<p class="highlight-years">{{ p.years }}</p>{%- endif -%}
+                {%- if p.title -%}<p class="highlight-years">{{ p.title }}</p>{%- endif -%}
+                {%- if p.highlights -%}
+                  <ul>{%- for h in p.highlights -%}<li>{{ h | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{%- endfor -%}</ul>
+                {%- endif -%}
+                {%- if p.now -%}<p class="highlight-now"><i class="fa-solid fa-arrow-right"></i> Now: {{ p.now }}</p>{%- endif -%}
+              </article>
             {%- endfor -%}
-          </ul>
+          </div>
         {%- endif -%}
       {%- endif -%}
     {%- endfor -%}

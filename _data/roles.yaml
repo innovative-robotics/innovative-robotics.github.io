@@ -12,6 +12,6 @@
   heading: Undergraduate Researchers
 - id: highschool
   heading: High School Researchers
-- id: alumni
-  heading: Alumni
-  compact: true   # shown as a simple list of names instead of photo cards
+- id: highlighted
+  heading: Highlighted Undergrads
+  compact: true   # shown as a grid of accomplishment cards instead of photo cards

@@ -63,7 +63,7 @@
   </div>
   <div class="person-body">
     <h4 class="person-name">{{ p.name }}</h4>
-    <p class="person-title">{{ p.title }}</p>
+    <p class="person-title">{{ p.title }}{% if p.since %}<span class="person-since"> · since {{ p.since }}</span>{% endif %}</p>
     <div class="person-bio">{{ p.bio | markdownify }}</div>
     {%- if p.links -%}
       <div class="person-links">

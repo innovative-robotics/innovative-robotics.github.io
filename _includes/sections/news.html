@@ -10,6 +10,7 @@
           <div>
             {%- if n.source or n.date -%}<span class="news-meta">{{ n.source }}{% if n.source and n.date %} &middot; {% endif %}{% if n.date %}{{ n.date | date: "%B %Y" }}{% endif %}</span>{%- endif -%}
             <a href="{{ n.link }}">{{ n.title }}</a>
+            {%- if n.category -%}<span class="news-cat">{{ n.category }}</span>{%- endif -%}
           </div>
         </li>
       {%- endfor -%}

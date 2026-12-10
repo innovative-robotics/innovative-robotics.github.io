@@ -17,6 +17,43 @@
 # Citation counts (for "most cited") are refreshed automatically every Monday.
 # ---------------------------------------------------------------------------
 
+- id: 10.1109/IROS61738.2026.11777209
+  tags:
+    - multi-agent systems
+    - bio-inspired
+
+- id: 10.1109/IROS61738.2026.11776237
+  tags:
+    - self-assembly
+    - robot algorithm
+
+- id: 10.1109/ICRA57385.2026.11695927
+  tags:
+    - self-assembly
+    - localization
+
+- id: 10.1002/aisy.202501218
+  tags:
+    - swarm robotics
+    - human-in-the-loop
+
+- id: 10.1016/j.ohx.2026.e00833
+  tags:
+    - hardware
+
+- id: 10.21872/2026IISE_15835
+  tags:
+    - power networks
+
+- id: 10.1016/j.ohx.2024.e00619
+  tags:
+    - hardware
+
+- id: 10.1007/978-3-032-04584-3_8
+  tags:
+    - self-assembly
+    - robot algorithm
+
 - id: 10.1109/LRA.2023.3290796
   image: https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7083369/10153452/10168247/swiss1-3290796-large.gif
   extra-links:

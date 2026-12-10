@@ -8,12 +8,14 @@
 #           up under their "Publications" button.
 #   also_published_as: (optional) other spellings of their name used on
 #           papers, e.g. ["P. Swissler"].
-#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool, alumni
-#           (this decides which group they appear in; groups are named in
-#           _data/roles.yaml)
+#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool,
+#           highlighted (this decides which group they appear in; groups are
+#           named in _data/roles.yaml)
 #   title:  the short line under their name
+#   since:  (optional) the year they joined the lab in this role, shown
+#           under their title, e.g. "PhD Student · since 2024"
 #   photo:  path to their picture in the images/members folder. Square photos
-#           look best. Leave out to use the placeholder.
+#           look best. Leave out to show their initials.
 #   bio:    a sentence or two about them
 #   links:  (optional) email, orcid, github, linkedin, website - full web
 #           addresses, or just the address for email / the number for orcid.
@@ -21,7 +23,10 @@
 #           person's Publications button with their newest and most cited
 #           papers, refreshed weekly from OpenAlex.
 #
-# To move someone to the alumni list, change their role to: alumni
+# Highlighted Undergraduate Students (role: highlighted) use:
+#   years:  e.g. "2023–2026", or "2024–present" for current students
+#   highlights: a list of accomplishments, one per line
+#   now:    (optional) where they went after graduating
 # ---------------------------------------------------------------------------
 
 - name: Petras Swissler
@@ -35,100 +40,175 @@
   links:
     email: petras.swissler@njit.edu
     orcid: 0000-0002-8528-4449
+    scholar: https://scholar.google.com/citations?user=-0QxNlEAAAAJ
+
+# --- Postdoctoral scholars ----------------------------------------------------
 
 - name: Myungjin Jung
   role: postdoc
   title: Postdoctoral Scholar
-  bio: Myungjin is a Postdoctoral Scholar. He received his PhD from Ohio State University.
+  since: 2024
+  bio: |
+    Myungjin joined the lab as a Postdoctoral Scholar in 2024 after receiving his PhD from Ohio State University. He works on energy-aware teams of heterogeneous robots, and presented "Energy-Aware Teaming by an Agile Explorer and a Solar-Powered Mothership" at IEEE IROS 2026.
+
+- name: Mohammad Katibeh
+  role: postdoc
+  title: Postdoctoral Scholar
+  since: 2025
+  bio: |
+    Mohammad joined the lab as a Postdoctoral Scholar in 2025. He presented "Shape Reconstruction of Robot Swarms via Vibration-Based Contact Sensing and Wireless Communication" at IEEE IROS 2026, and contributed to Kastor, a self-assembling robotic conveyor system for construction-site waste removal, presented at DARS 2026.
+
+# --- PhD students -------------------------------------------------------------
 
 - name: Arman Rashidioun
+  also_published_as: ["Mohammadali Rashidioun", "Mohamadali Rashidioun", "Mohammad Ali Rashidioun"]
   role: phd
   title: PhD Student
-  bio: Arman is a 1st year PhD student.
+  since: 2024
+  bio: |
+    Arman (Mohammad Ali) joined the lab as a PhD student in 2024. He won the 2026 NJIT GSA 3-Minute Research Presentation competition and is first author of "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure" (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery networks (IROS 2026).
 
 - name: Roberto Torres
   role: phd
   title: PhD Student
-  bio: Roberto is a 1st year PhD student who has been working in the lab since he was an undergraduate student in the NJIT robotics team.
+  since: 2024
+  bio: |
+    Roberto joined the lab as an undergraduate in 2022, completed his M.S. here in 2024 with a thesis on self-assembling robot tiles for disaster applications, and started his PhD in 2024. He received an ASCENDR Fellowship in 2026 and leads ChromaClimber, a light-controlled wall-climbing robot swarm presented at IEEE IROS 2026.
 
-- name: Kemi Folami
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Kemi is a 1st year Undergraduate in the department of Electrical Engineering at the New Jersey Institute of Technology.
+# --- Highlighted undergraduate students (from Dr. Swissler's CV) -------------
 
-- name: Kevin Navarro
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Kevin is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Dasha Nabokova
+  role: highlighted
+  years: 2026–present
+  highlights:
+    - NJIT Undergraduate Research and Innovation Spring Research Grant
 
-- name: Lindsay Burke
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Lindsay is a 3rd year Undergraduate in the department of Computer Science at the New Jersey Institute of Technology.
+- name: Caleb Polillio
+  role: highlighted
+  years: 2024–present
+  highlights:
+    - "Lead author: AeRove, a hybrid aerial-terrestrial drone for pipeline inspection (IROS 2026 workshop paper)"
+    - NJIT Undergraduate Research and Innovation Spring Research Grant
+    - Dean's Undergraduate Conference Travel Grant
+    - Third place, 2026 Dana Knox Research Showcase
 
-- name: Nicholas Sahu
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Nick is a 3rd year Undergraduate in the department of Data Science at the New Jersey Institute of Technology.
+- name: Nidhi Sakpal
+  role: highlighted
+  years: 2024–present
+  highlights:
+    - NJIT Honors Summer Research Institute 2026
+    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
 
-- name: Oscar Zamora
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Oscar is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Pranay KC
+  role: highlighted
+  years: 2023–present
+  highlights:
+    - "Lead author: \"Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy Constraints\" (IISE 2026)"
 
 - name: Tatiana Mejia
-  role: undergrad
-  title: Undergraduate Researcher
-  bio: Tatiana is a 2nd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+  role: highlighted
+  years: 2023–present
+  highlights:
+    - PI of a winning NASA L'SPACE proposal
+    - Winner, NJIT ASME Shark Tank
 
-# --- Alumni (former members) -------------------------------------------------
+- name: Lindsay Burke
+  role: highlighted
+  years: 2023–2026
+  highlights:
+    - "Author: \"Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent Systems using Frequency Sweeps\" (IROS 2026)"
+    - Department of Energy Computational Science Graduate Fellowship
+    - Department of Defense SMART Fellowship
+    - NJIT Undergraduate Research and Innovation Summer Research Fellowship (2025)
+    - HSRI 2024 Summer Research Fellowship
+    - Finalist, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+  now: PhD student at the University of Michigan
 
-- name: Daniel Sabogal Olarte
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Dan graduated from NJIT in the department of Mechanical and Industrial Engineering last year but returned to try out his hand at research.
+- name: Renzo Rey
+  role: highlighted
+  years: "2025"
+  highlights:
+    - McNair Summer 2026 Fellowship
 
-- name: Joshua Charles
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Joshua is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Nicholas Sahu
+  role: highlighted
+  years: 2023–2025
+  highlights:
+    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
+    - Winner, NJIT Undergraduate Research and Innovation Award
 
-- name: Karl Sales
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Karl is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Diya Pottangadi
+  role: highlighted
+  years: 2024–2025
+  highlights:
+    - HSRI 2025 Summer Research Fellowship
+    - 1st place, Albert Dorman Honors College Interdisciplinary Research Forum
 
-- name: Matheus Luiz Cardoso
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Matheus is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Luke Shen
+  role: highlighted
+  years: "2024"
+  highlights:
+    - HSRI 2024 Summer Research Fellowship
+
+- name: Oscar Zamora
+  role: highlighted
+  years: "2024"
+  highlights:
+    - McNair Summer 2024 Fellowship
+  now: PhD student at NJIT
+
+- name: Aaron Silberberg
+  role: highlighted
+  years: "2024"
+  highlights:
+    - Independent study (Spring 2024)
+  now: Mechanical Engineer at Abramson Engineering
 
 - name: Raaid Kabir
-  role: alumni
-  title: Undergraduate Researcher
-  photo: images/members/rkabir.jpg
-  bio: |
-    Raaid Kabir is a 4th year Undergraduate in the department of Electrical and Computer Engineering at the New Jersey Institute of Technology.
+  role: highlighted
+  years: 2023–2024
+  highlights:
+    - "Author: \"Human-in-the-Loop Swarms: A Bionic Swarm Approach to Real-World Soil Mapping\" (Advanced Intelligent Systems)"
+    - Newark College of Engineering Outstanding Senior Award
+  now: Embedded Flight Software Engineer at Blue Origin
 
-    Raaid brings a diverse educational background and expertise in robotics, machine learning, and hardware, positioning them at the forefront of interdisciplinary research and development.
+- name: Matheus Luiz Cardoso
+  role: highlighted
+  years: "2023"
+  highlights:
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+  now: R&D Engineer at Boston Scientific
 
-    In addition to his academic endeavors, Raaid enjoys engaging in outdoor exploration, culinary exploration, and immersive gaming experiences, with a particular interest in video games developed by FromSoftware.
-  links:
-    email: rk798@njit.edu
-    github: https://github.com/raaidkabir
-    linkedin: https://www.linkedin.com/in/raaid-kabir/
+- name: Roberto Torres
+  role: highlighted
+  years: 2022–2023
+  highlights:
+    - NJIT Undergraduate Research and Innovation Summer Fellowship
+  now: PhD student in this lab
 
-- name: Rajan Bhanderi
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Rajan is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
-
-- name: Siddiq Mohammad
-  role: alumni
-  title: Masters Student Researcher
-  bio: Siddiq is a 2nd year Masters in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+- name: Kevin Navarro
+  role: highlighted
+  years: 2022–2025
+  highlights:
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - NSF GS-LSAMP Fellowship
 
 - name: Victoria Almeyda
-  role: alumni
-  title: Undergraduate Researcher
-  bio: Victoria is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+  role: highlighted
+  years: 2022–2024
+  highlights:
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - NSF GS-LSAMP Fellowship
+  now: Laboratory Assistant at NJIT
+
+- name: Aziz Mili
+  role: highlighted
+  years: "2023"
+  highlights:
+    - Foreign exchange research internship
+
+- name: Arick Iglesias
+  role: highlighted
+  years: 2022–2023
+  highlights:
+    - Finalist, NJIT Undergraduate Research and Innovation Award

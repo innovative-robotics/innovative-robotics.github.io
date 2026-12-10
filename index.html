@@ -1,0 +1,14 @@
+---
+layout: default
+---
+{%- comment -%}
+  The whole site is this one page. Sections come from _data/sections.yaml,
+  in the order listed there. Each section "type" has a template in
+  _includes/sections/.
+{%- endcomment -%}
+{%- for section in site.data.sections -%}
+  {%- if section.hidden != true -%}
+    {%- capture template -%}sections/{{ section.type }}.html{%- endcapture -%}
+    {% include {{ template }} section=section %}
+  {%- endif -%}
+{%- endfor -%}

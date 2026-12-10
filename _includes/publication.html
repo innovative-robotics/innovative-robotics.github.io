@@ -1,0 +1,27 @@
+{%- assign pub = include.pub -%}
+<article class="pub">
+  {%- if pub.image -%}
+    <a class="pub-image" href="{{ pub.link }}"><img src="{{ pub.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>
+  {%- endif -%}
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="{{ pub.link }}">{{ pub.title }}</a></h3>
+    <p class="pub-authors">{{ pub.authors | join: ", " }}</p>
+    <p class="pub-meta">
+      <span>{{ pub.publisher }}</span>
+      {%- if pub.date -%}<span> &middot; {{ pub.date | date: "%Y" }}</span>{%- endif -%}
+      {%- if pub.cited_by and pub.cited_by > 0 -%}<span class="pub-cites"> &middot; <i class="fa-solid fa-quote-right"></i> cited {{ pub.cited_by }} times</span>{%- endif -%}
+    </p>
+    {%- if pub.tags -%}
+      <div class="tags">{%- for t in pub.tags -%}<span class="tag">{{ t }}</span>{%- endfor -%}</div>
+    {%- endif -%}
+    {%- if pub.extra-links -%}
+      <div class="pub-links">
+        {%- for l in pub.extra-links -%}
+          {%- assign icon = "fa-solid fa-file-lines" -%}
+          {%- if l.link contains "youtu" -%}{%- assign icon = "fa-brands fa-youtube" -%}{%- elsif l.type == "source" -%}{%- assign icon = "fa-solid fa-arrow-up-right-from-square" -%}{%- endif -%}
+          <a class="chip" href="{{ l.link }}"><i class="{{ icon }}"></i> {{ l.text | default: "Link" }}</a>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+  </div>
+</article>

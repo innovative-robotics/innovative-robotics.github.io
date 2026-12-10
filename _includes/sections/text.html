@@ -1,0 +1,7 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container narrow">
+    <h2 class="section-title">{{ s.title }}</h2>
+    <div class="prose">{{ s.text | markdownify }}</div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container">
+    <h2 class="section-title">{{ s.title }}</h2>
+    {%- if s.text -%}<div class="prose section-lead center">{{ s.text | markdownify }}</div>{%- endif -%}
+    {%- for role in site.data.roles -%}
+      {%- assign members = site.data.people | where: "role", role.id -%}
+      {%- if members.size > 0 -%}
+        <h3 class="group-title">{{ role.heading }}</h3>
+        {%- if role.compact -%}
+          <ul class="alumni-list">
+            {%- for p in members -%}
+              <li><strong>{{ p.name }}</strong><span>{{ p.title }}</span></li>
+            {%- endfor -%}
+          </ul>
+        {%- else -%}
+          <div class="people-grid">
+            {%- for p in members -%}
+              {% include person.html person=p %}
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</section>

@@ -1,6 +1,7 @@
 from util import *
 from importlib import import_module
 from dict_hash import sha256
+from citation_counts import add_citation_counts
 
 # config info for input/output files and plugins
 config = {}
@@ -123,6 +124,12 @@ for index, source in enumerate(sources):
 if will_exit:
     log("One or more sources failed to be cited", 3, "red")
     exit(1)
+
+log("Updating citation counts")
+
+# look up how many times each publication has been cited (used for the
+# "most cited" lists on the team section). never fails the whole run.
+add_citation_counts(new_citations, citations)
 
 log("Exporting citations")
 

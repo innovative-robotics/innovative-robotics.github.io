@@ -1,0 +1,8 @@
+# YouTube videos shown under "Examples of what we work on".
+# youtube: the code at the end of the video's address,
+#          e.g. https://www.youtube.com/watch?v=Z1dp0QNc9C0  ->  Z1dp0QNc9C0
+# title:   a short description (used for accessibility and as a caption)
+- youtube: Z1dp0QNc9C0
+  title: Lab video 1
+- youtube: Ln4GuFyTY0k
+  title: Lab video 2

@@ -130,7 +130,7 @@ def save_data(filename, data):
         raise Exception(f"Can't dump {filename} as YAML")
 
     # write warning note to top of file
-    note = "# DO NOT EDIT, GENERATED AUTOMATICALLY FROM SOURCES.YAML (AND ELSEWHERE)\n# See https://github.com/greenelab/lab-website-template/wiki/Citations"
+    note = "# DO NOT EDIT, GENERATED AUTOMATICALLY FROM SOURCES.YAML (AND ELSEWHERE)\n# To add a publication, edit _data/sources.yaml (see UPDATING.md)"
     try:
         with open(path, "r") as file:
             data = file.read()

@@ -1,0 +1,27 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container">
+    <h2 class="section-title">{{ s.title }}</h2>
+    <div class="split">
+      <div class="prose">{{ s.text | markdownify }}</div>
+      {%- if s.image -%}<img class="split-image" src="{{ s.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
+    </div>
+    <div class="card-grid">
+      {%- for r in site.data.resources -%}
+        <article class="card">
+          {%- if r.image -%}
+            {%- if r.link -%}<a href="{{ r.link }}">{%- endif -%}
+            <img src="{{ r.image | relative_url }}" alt="{{ r.title }}" loading="lazy">
+            {%- if r.link -%}</a>{%- endif -%}
+          {%- endif -%}
+          <div class="card-body">
+            <h3>{% if r.link %}<a href="{{ r.link }}">{{ r.title }}</a>{% else %}{{ r.title }}{% endif %}</h3>
+            {%- if r.subtitle -%}<p class="card-subtitle">{{ r.subtitle }}</p>{%- endif -%}
+            {{ r.description | markdownify }}
+            {%- if r.tags -%}<div class="tags">{%- for t in r.tags -%}<span class="tag">{{ t }}</span>{%- endfor -%}</div>{%- endif -%}
+          </div>
+        </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>

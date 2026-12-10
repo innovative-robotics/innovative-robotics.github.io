@@ -7,10 +7,13 @@
       <div class="prose">{{ s.text | markdownify }}</div>
       {%- if s.image -%}<img class="split-image" src="{{ s.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
     </div>
-    <div class="pub-list">
-      {%- for pub in pubs -%}
-        {% include publication.html pub=pub %}
-      {%- endfor -%}
+    <div class="scroller" data-scroller>
+      {% include scroll-buttons.html label="publications" %}
+      <div class="scroll-track pub-track" tabindex="0" aria-label="Publications, scroll sideways for more">
+        {%- for pub in pubs -%}
+          {% include publication.html pub=pub %}
+        {%- endfor -%}
+      </div>
     </div>
   </div>
 </section>

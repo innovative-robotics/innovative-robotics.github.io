@@ -75,6 +75,12 @@
     Interested in robotics? Want to do research? Email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu)
   # People are listed in _data/people.yaml
 
+- id: news
+  type: news
+  menu: News
+  title: Media and press announcements regarding work in this lab
+  # News items are listed in _data/news.yaml
+
 - id: openings
   type: text
   menu: Join Us
@@ -111,12 +117,6 @@
     The lab has a dedicated room full of workbenches, 3D printers, and mechatronics equipment. Swing by ME333K if you want to check it out!
     The lab has access to state-of-the-art manufacturing equipment thanks to the expansive NJIT maker space.
   # The facilities themselves are listed in _data/resources.yaml
-
-- id: news
-  type: news
-  menu: News
-  title: Media and press announcements regarding work in this lab
-  # News items are listed in _data/news.yaml
 
 - id: funding
   type: funding

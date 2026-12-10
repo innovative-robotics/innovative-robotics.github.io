@@ -53,6 +53,7 @@
 
 - id: videos
   type: videos
+  hidden: true   # change to false to show this section again
   title: Examples of what we work on
   # The videos themselves are listed in _data/videos.yaml
 
@@ -104,7 +105,6 @@
   type: resources
   menu: Resources
   title: Lab Resources
-  image: images/tools.jpg
   text: |
     This lab's greatest assets are the people who bring robot concepts into reality. Every effort is made to ensure that students and researchers have the tools they need to make that happen.
 

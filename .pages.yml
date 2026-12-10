@@ -75,6 +75,14 @@ content:
       - { name: hidden, label: Hide this section, type: boolean }
       - { name: title, label: Heading, type: string }
       - { name: text, label: Text, type: text }
+      - name: buttons
+        label: Buttons (for an email button, start the URL with mailto:)
+        type: object
+        list: true
+        fields:
+          - { name: text, label: Button text, type: string }
+          - { name: url, label: URL, type: string }
+          - { name: icon, label: Icon (Font Awesome class, optional), type: string }
 
   - name: videos
     label: Videos

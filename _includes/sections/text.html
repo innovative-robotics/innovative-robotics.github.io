@@ -3,5 +3,12 @@
   <div class="container narrow">
     <h2 class="section-title">{{ s.title }}</h2>
     <div class="prose">{{ s.text | markdownify }}</div>
+    {%- if s.buttons -%}
+      <div class="button-row">
+        {%- for b in s.buttons -%}
+          <a class="button button-primary" href="{{ b.url }}"><i class="{{ b.icon | default: 'fa-solid fa-link' }}"></i> {{ b.text }}</a>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
   </div>
 </section>

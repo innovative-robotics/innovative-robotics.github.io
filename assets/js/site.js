@@ -32,6 +32,38 @@
     sections.forEach(function (s) { observer.observe(s); });
   }
 
+  // sideways scrolling rows (videos, team): arrow buttons, arrow keys, edge fade
+  document.querySelectorAll("[data-scroller]").forEach(function (box) {
+    var track = box.querySelector(".scroll-track");
+    var prev = box.querySelector('[data-dir="-1"]');
+    var next = box.querySelector('[data-dir="1"]');
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      box.classList.toggle("no-overflow", max <= 2);
+      box.classList.toggle("at-end", track.scrollLeft >= max - 2);
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = track.scrollLeft >= max - 2;
+    }
+    function step(dir) {
+      var item = track.firstElementChild;
+      var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+      var size = item ? item.getBoundingClientRect().width + gap : track.clientWidth;
+      var count = Math.max(1, Math.floor(track.clientWidth / size));
+      track.scrollBy({ left: dir * size * count, behavior: "smooth" });
+    }
+    prev.addEventListener("click", function () { step(-1); });
+    next.addEventListener("click", function () { step(1); });
+    track.addEventListener("keydown", function (e) {
+      if (e.target !== track) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+    });
+    track.addEventListener("scroll", update, { passive: true });
+    if ("ResizeObserver" in window) { new ResizeObserver(update).observe(track); }
+    window.addEventListener("resize", update);
+    update();
+  });
+
   // "Publications" tray on each team member's card
   document.querySelectorAll(".pub-toggle").forEach(function (button) {
     var tray = document.getElementById(button.getAttribute("aria-controls"));

@@ -93,8 +93,22 @@ main > section.section:nth-of-type(odd) { background: var(--paper-alt); }
   .section { padding: 64px 0; }
 }
 
+/* ---------- sideways scrolling rows (videos, team) ---------- */
+.scroller { position: relative; }
+.scroll-buttons { display: flex; justify-content: flex-end; gap: 8px; margin: -8px 0 14px; }
+.scroll-btn { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); cursor: pointer; font-size: 0.95rem; box-shadow: var(--shadow); transition: background .15s, color .15s, opacity .15s; }
+.scroll-btn:hover:not(:disabled) { background: var(--ink); color: #fff; }
+.scroll-btn:disabled { opacity: 0.35; cursor: default; }
+.scroller.no-overflow .scroll-buttons { display: none; }
+.scroll-track { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 4px; padding: 4px 4px 24px; align-items: flex-start; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.scroll-track > * { flex: none; min-width: 0; scroll-snap-align: start; }
+.scroll-track:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; border-radius: 8px; }
+.scroller::after { content: ""; position: absolute; top: 58px; right: 0; bottom: 24px; width: 48px; pointer-events: none; background: linear-gradient(to right, transparent, var(--fade, var(--paper))); opacity: 1; transition: opacity .2s; }
+.scroller.at-end::after, .scroller.no-overflow::after { opacity: 0; }
+main > section.section:nth-of-type(odd) .scroller { --fade: var(--paper-alt); }
+
 /* ---------- videos ---------- */
-.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+.video-track > .video { width: min(560px, 85vw); }
 .video { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #000; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; }
 
@@ -116,7 +130,8 @@ main > section.section:nth-of-type(odd) { background: var(--paper-alt); }
 
 /* ---------- team ---------- */
 .group-title { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ink-soft); margin: 48px 0 20px; font-weight: 700; }
-.people-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; align-items: start; }
+.people-track > .person { width: 270px; }
+@media (max-width: 600px) { .people-track > .person { width: 78vw; } }
 .person { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
 .person-photo { position: relative; }
 .person-photo img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--paper-alt); }
@@ -193,3 +208,11 @@ address { font-style: normal; color: var(--ink-soft); }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ---------- justified body text ---------- */
+.prose p, .prose li, .feature-card p, .person-bio p, .card-body p {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.center p, .section-lead.center p { text-align: center; }

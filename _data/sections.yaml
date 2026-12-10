@@ -47,9 +47,6 @@
     - text: Learn about NJIT
       icon: fa-solid fa-book
       url: https://mie.njit.edu/
-    - text: Lab Knowledge Base
-      icon: fa-solid fa-book
-      url: https://swissler-innovative-robotics-lab.gitbook.io/lab-onboarding/
   # The group photo shown in this section
   photo: images/Group.jpg
   photo_title: Our Team

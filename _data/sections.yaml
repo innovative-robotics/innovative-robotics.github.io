@@ -22,16 +22,12 @@
 - id: about
   type: about
   menu: About
-  title: Making cool robots to solve real-world problems
+  title: Real-world robots
   contact_button: Feel free to reach out!
   text: |
-    The IRL is an academic research laboratory at NJIT that focuses on developing real-world, novel robotic systems.
-    Key to developing these robots is the question of "so what." Why develop robots that are able to build bridges out of their own bodies? Why look at ways that robots can adapt their configuration based on unexpected environments?
-    Ultimately: we want these robots to improve the lives of people across the world.
-    Our work aims to establish a blueprint for how robots can be used to address these real-world issues.
+    The IRL is an academic research lab at NJIT building novel robotic systems for real-world problems. We start from the question of "so what": why build robots that form bridges out of their own bodies, or that reshape themselves to fit unexpected environments? Ultimately, we want our robots to improve people's lives around the world.
 
-    If this sounds interesting to you and you'd like to work in this lab, email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu) or click the button above.
-    The New Jersey Institute of Technology is an R1 public research university located about 30 minutes by train from Manhattan and provides ample opportunities for students to apply themselves and explore robotics.
+    Want to join? Email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu). NJIT is an R1 public research university about 30 minutes by train from Manhattan, with ample opportunities to explore robotics.
   buttons:
     - text: See our lab's GitHub
       icon: fa-brands fa-github
@@ -47,13 +43,13 @@
   photo_title: Our Team
   photo_caption: >-
     The core of the lab includes (left to right) our Postdoc Myungjin Jung,
-    Ph.D. students Roberto Torres and Arman Rashidioun, as well as Dr. Swissler.
+    Ph.D. students Roberto Torres and Mohammadali Rashidioun, as well as Dr. Swissler.
     We are always welcoming of new students, just reach out to one of our
     members or attend one of our swarm paper discussions.
 
 - id: videos
   type: videos
-  title: Examples of what we work on
+  title: Our work in action
   # The videos themselves are listed in _data/videos.yaml
 
 - id: research
@@ -62,10 +58,20 @@
   title: Our Research
   image: images/wrench.png
   text: |
-    Our focus is the full-stack development of robotic systems. This includes everything from conceptualizing new robot mechanisms, to the building and design of robotic systems, to the development of algorithms that these new robots can use.
-
-    Below are listed the publications of our lab members.
-  # The publications themselves are listed in _data/publications.yaml
+    Our focus is the full-stack development of robotic systems, from conceptualizing new robot mechanisms, to building them, to the algorithms they run.
+  # The big questions that drive the lab, shown as cards. Add, remove or reword freely.
+  questions:
+    - title: Robot self-assembly
+      icon: fa-solid fa-cubes
+      question: How can robots join their bodies to form useful structures?
+    - title: Collective robotics
+      icon: fa-solid fa-circle-nodes
+      question: How can we use the unique abilities of distributed robotic systems, especially UAVs in real-world settings?
+    - title: Cross-disciplinary robotics
+      icon: fa-solid fa-diagram-project
+      question: What synergies are there between robotics and biology, manufacturing, urban science, and other disparate fields?
+  publications_intro: Below are listed the publications of our lab members.
+  # The publications themselves are listed in _data/sources.yaml
 
 - id: team
   type: team
@@ -74,6 +80,12 @@
   text: |
     Interested in robotics? Want to do research? Email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu)
   # People are listed in _data/people.yaml
+
+- id: news
+  type: news
+  menu: News
+  title: In the news
+  # News items are listed in _data/news.yaml
 
 - id: openings
   type: text
@@ -111,12 +123,6 @@
     The lab has a dedicated room full of workbenches, 3D printers, and mechatronics equipment. Swing by ME333K if you want to check it out!
     The lab has access to state-of-the-art manufacturing equipment thanks to the expansive NJIT maker space.
   # The facilities themselves are listed in _data/resources.yaml
-
-- id: news
-  type: news
-  menu: News
-  title: Media and press announcements regarding work in this lab
-  # News items are listed in _data/news.yaml
 
 - id: funding
   type: funding

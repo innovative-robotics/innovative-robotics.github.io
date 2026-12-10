@@ -1,6 +1,117 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY FROM SOURCES.YAML (AND ELSEWHERE)
 # To add a publication, edit _data/sources.yaml (see UPDATING.md)
 
+- id: 10.1109/IROS61738.2026.11777209
+  title: "Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative\
+    \ Multi-Agent Systems using Frequency Sweeps\n                    <sup>*</sup>"
+  authors:
+  - Petras Swissler
+  - Lindsay Burke
+  - Julia Hyland Bruno
+  publisher: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems
+    (IROS)
+  date: '2026-09-01'
+  link: https://doi.org/hcw23g
+  tags:
+  - multi-agent systems
+  - bio-inspired
+  _cache: 2054aa493571a1ce00cc9d6be14ce39ee0a7c98a9a8a2147ca51abb2f064578d
+  cited_by: 0
+- id: 10.1109/IROS61738.2026.11776237
+  title: 'DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using Recursive
+    Branching in Information-Limited Environments'
+  authors:
+  - Mohammadali Rashidioun
+  - Sangwoo Park
+  - Petras Swissler
+  publisher: 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems
+    (IROS)
+  date: '2026-09-01'
+  link: https://doi.org/hcw23h
+  tags:
+  - self-assembly
+  - robot algorithm
+  _cache: bf7c6574d1089d23262ff6529e4383e5c7c6890c2a2a59573e502d3814f843a1
+  cited_by: 0
+- id: 10.1109/ICRA57385.2026.11695927
+  title: Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure
+  authors:
+  - Mohammadali Rashidioun
+  - Michael Sosa
+  - Petras Swissler
+  publisher: 2026 IEEE International Conference on Robotics and Automation (ICRA)
+  date: '2026-06-01'
+  link: https://doi.org/hcw23j
+  tags:
+  - self-assembly
+  - localization
+  _cache: b64b6132071eb4607659ebc2f94d34a929c2107404a718ea75919e71fb9dc0d1
+  cited_by: 0
+- id: 10.1002/aisy.202501218
+  title: "Human\u2010in\u2010the\u2010Loop Swarms: A Bionic Swarm Approach to Real\u2010\
+    World Soil Mapping"
+  authors:
+  - Petras Swissler
+  - Mohammadali Rashidioun
+  - Nicholas Sahu
+  - Raaid Kabir
+  - Ayodeji Aderibigbe
+  - Oladoyin Kolawole
+  publisher: Advanced Intelligent Systems
+  date: '2026-06-21'
+  link: https://doi.org/hcw23k
+  tags:
+  - swarm robotics
+  - human-in-the-loop
+  _cache: 089b6fef82faa4fff7d5a980179724a1d2c0036bd7295ff38832e35be0f24534
+  cited_by: 0
+- id: 10.1016/j.ohx.2026.e00833
+  title: 'TinZr: A compact wireless ESP32-C3 platform for multi-modal physiological
+    sensor integration and data acquisition'
+  authors:
+  - Ludvik Alkhoury
+  - Tony Moore
+  - Petras Swissler
+  - N. Jeremy Hill
+  - Sudhin A. Shah
+  - Moshe Kam
+  publisher: HardwareX
+  date: '2026-12-01'
+  link: https://doi.org/hcs9ss
+  tags:
+  - hardware
+  _cache: 2c85929bd9d917932be8d96bfef99326e3992ff24080f6f786c22943a04a238b
+  cited_by: 1
+- id: 10.1016/j.ohx.2024.e00619
+  title: 'SyncGenie: A programmable event synchronization device for neuroscience
+    research'
+  authors:
+  - Ludvik Alkhoury
+  - Giacomo Scanavini
+  - Petras Swissler
+  - Sudhin A. Shah
+  - Disha Gupta
+  - N. Jeremy Hill
+  publisher: HardwareX
+  date: '2025-03-01'
+  link: https://doi.org/hb44mx
+  tags:
+  - hardware
+  _cache: fa33a1a472820faff4ae8352abcbed747efdfc13a8622d0337a79a9d32801f62
+  cited_by: 4
+- id: 10.1007/978-3-032-04584-3_8
+  title: "Behavioral Heterogeneity Enhances Self-assembly: Exploring Variants of\_\
+    the\_ReactiveBuild Algorithm"
+  authors:
+  - Petras Swissler
+  publisher: Springer Proceedings in Advanced Robotics
+  date: '2025-11-02'
+  link: https://doi.org/hcw23n
+  tags:
+  - self-assembly
+  - robot algorithm
+  _cache: 9ccff656a31f86a167ef0a3bfa34a2c01b41e9d95ce883d8b5aa069a737039d4
+  cited_by: 2
 - id: 10.1109/LRA.2023.3290796
   title: 'FireAntV3: A Modular Self-Reconfigurable Robot Toward Free-Form Self-Assembly
     Using Attach-Anywhere Continuous Docks'

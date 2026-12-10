@@ -63,8 +63,23 @@ optionally add an `image`, `tags`, and `extra-links` (paper PDF, video, etc.);
 see the existing entries for examples. Don't edit `citations.yaml` by hand;
 it's generated.
 
-The paper also shows up under each author's **Publications** button on the Team
-section, matched by name. If someone publishes under a different spelling, add
+### Each person's Publications button
+The button shows that person's 3 newest and 3 most cited papers. For anyone
+with an ORCID in `people.yaml`, these come from [OpenAlex](https://openalex.org)
+(a free, open index of research papers) and cover everything linked to their
+ORCID, not just this site's list:
+```yaml
+  links:
+    orcid: 0000-0002-8528-4449
+```
+The **Person Publications** GitHub Action refreshes them every Monday and
+whenever `people.yaml` changes, or on demand: **Actions → Person Publications →
+Run workflow**. No account or key is needed. Tip: people should make sure their
+papers are attached to their ORCID record (orcid.org); OpenAlex picks them up
+from there and from publishers.
+
+For people without an ORCID, the button shows papers from this site's own
+publication list (`sources.yaml`), matched by author name. If someone publishes under a different spelling, add
 it to their entry in `people.yaml`:
 ```yaml
   also_published_as: ["P. Swissler"]

@@ -1,0 +1,50 @@
+name: Person Publications
+
+# Refreshes each lab member's "Publications" tray from OpenAlex, using the
+# ORCID in _data/people.yaml. Runs every Monday, when people.yaml changes,
+# and on demand from the Actions tab ("Run workflow").
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "_data/people.yaml"
+      - "person-pubs/**"
+      - ".github/workflows/person-publications.yaml"
+  pull_request:
+    paths:
+      - "_data/people.yaml"
+      - "person-pubs/**"
+      - ".github/workflows/person-publications.yaml"
+  schedule:
+    - cron: "30 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    name: Update person publications
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install packages
+        run: python -m pip install PyYAML==6.0.2
+      - name: Fetch publications from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python ./person-pubs/fetch.py
+      - name: Commit updated data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          file_pattern: "_data/person_publications.yaml"
+          commit_message: "Update person publications from OpenAlex"

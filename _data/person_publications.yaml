@@ -1,0 +1,139 @@
+# DO NOT EDIT: generated weekly from OpenAlex by person-pubs/fetch.py
+# A person appears here once their ORCID is in _data/people.yaml (see UPDATING.md)
+
+0000-0002-8528-4449:
+  name: Petras Swissler
+  recent:
+  - title: 'AeRove: A Compact Bimodal Aerial-Terrestrial Drone with Rapid Bistable
+      Reconfiguration for Close-Range Pipeline Inspection'
+    link: https://doi.org/10.48550/arxiv.2609.20965
+    venue: arXiv
+    year: '2026'
+    cited_by: 0
+  - title: 'DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using
+      Recursive Branching in Information-Limited Environments'
+    link: https://doi.org/10.1109/iros61738.2026.11776237
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  - title: 'Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative
+      Multi-Agent Systems using Frequency Sweeps *'
+    link: https://doi.org/10.1109/iros61738.2026.11777209
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  cited:
+  - title: 'FireAnt3D: a 3D self-climbing robot towards non-latticed robotic self-assembly'
+    link: https://doi.org/10.1109/iros45743.2020.9341116
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2020'
+    cited_by: 68
+  - title: 'FireAnt: A Modular Robot with Full-Body Continuous Docks'
+    link: https://doi.org/10.1109/icra.2018.8463146
+    venue: Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+    year: '2018'
+    cited_by: 44
+  - title: 'FireAntV3: A Modular Self-Reconfigurable Robot Toward Free-Form Self-Assembly
+      Using Attach-Anywhere Continuous Docks'
+    link: https://doi.org/10.1109/lra.2023.3290796
+    venue: IEEE Robotics and Automation Letters
+    year: '2023'
+    cited_by: 18
+0000-0001-5530-0105:
+  name: Myungjin Jung
+  recent:
+  - title: SPARC
+    link: https://doi.org/10.17605/osf.io/vc6xw
+    venue: ''
+    year: '2026'
+    cited_by: 0
+  cited:
+  - title: SPARC
+    link: https://doi.org/10.17605/osf.io/vc6xw
+    venue: ''
+    year: '2026'
+    cited_by: 0
+0000-0003-3742-2656:
+  name: Mohammad Katibeh
+  recent:
+  - title: Aerodynamic modeling and design optimization of a variable-pitch variable-camber
+      piezocomposite rotor
+    link: https://doi.org/10.1177/1045389x261448941
+    venue: Journal of Intelligent Material Systems and Structures
+    year: '2026'
+    cited_by: 2
+  - title: System identification and experimental investigation of mechanism-free
+      ornithopter wings
+    link: https://doi.org/10.1016/j.ijmecsci.2025.110211
+    venue: International Journal of Mechanical Sciences
+    year: '2025'
+    cited_by: 12
+  - title: Design Optimization of Mechanism-Free Ornithopters Based on a Coupled State-Space
+      Model
+    link: https://doi.org/10.1115/smasis2024-138083
+    venue: ASME Conference on Smart Materials, Adaptive Structures and Intelligent
+      Systems (SMASIS)
+    year: '2024'
+    cited_by: 1
+  cited:
+  - title: System identification and experimental investigation of mechanism-free
+      ornithopter wings
+    link: https://doi.org/10.1016/j.ijmecsci.2025.110211
+    venue: International Journal of Mechanical Sciences
+    year: '2025'
+    cited_by: 12
+  - title: An Experimental and Numerical Study of a Solid-State Ornithopter Wing Performance
+    link: https://doi.org/10.1115/smasis2021-67806
+    venue: ASME Conference on Smart Materials, Adaptive Structures and Intelligent
+      Systems (SMASIS)
+    year: '2021'
+    cited_by: 9
+  - title: Parametric Analysis of Structural Properties of a Rectangular Partially-Clamped
+      Wing
+    link: https://doi.org/10.1115/smasis2020-2212
+    venue: ASME Conference on Smart Materials, Adaptive Structures and Intelligent
+      Systems (SMASIS)
+    year: '2020'
+    cited_by: 5
+0009-0004-7053-3678:
+  name: Mohammadali Rashidioun
+  recent:
+  - title: 'DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using
+      Recursive Branching in Information-Limited Environments'
+    link: https://doi.org/10.1109/iros61738.2026.11776237
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  - title: Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
+      and Energy Constraints
+    link: https://doi.org/10.48550/arxiv.2607.01462
+    venue: arXiv
+    year: '2026'
+    cited_by: 0
+  - title: 'Human‐in‐the‐Loop Swarms: A Bionic Swarm Approach to Real‐World Soil Mapping'
+    link: https://doi.org/10.1002/aisy.202501218
+    venue: Advanced Intelligent Systems
+    year: '2026'
+    cited_by: 0
+  cited:
+  - title: 'DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using
+      Recursive Branching in Information-Limited Environments'
+    link: https://doi.org/10.1109/iros61738.2026.11776237
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  - title: Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
+      and Energy Constraints
+    link: https://doi.org/10.48550/arxiv.2607.01462
+    venue: arXiv
+    year: '2026'
+    cited_by: 0
+  - title: 'Human‐in‐the‐Loop Swarms: A Bionic Swarm Approach to Real‐World Soil Mapping'
+    link: https://doi.org/10.1002/aisy.202501218
+    venue: Advanced Intelligent Systems
+    year: '2026'
+    cited_by: 0
+0009-0002-3258-3290:
+  name: Roberto Torres
+  recent: []
+  cited: []

@@ -3,12 +3,15 @@
   <div class="container">
     <h2 class="section-title">{{ s.title }}</h2>
     {%- if s.text -%}<div class="prose section-lead">{{ s.text | markdownify }}</div>{%- endif -%}
-    <div class="video-grid">
+    <div class="scroller" data-scroller>
+      {% include scroll-buttons.html label="videos" %}
+      <div class="scroll-track video-track" tabindex="0" aria-label="Videos, scroll sideways for more">
       {%- for v in site.data.videos -%}
         <div class="video">
           <iframe src="https://www.youtube-nocookie.com/embed/{{ v.youtube }}" title="{{ v.title | escape }}" loading="lazy" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
         </div>
       {%- endfor -%}
+      </div>
     </div>
   </div>
 </section>

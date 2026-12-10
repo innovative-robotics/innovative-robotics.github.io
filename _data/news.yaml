@@ -1,5 +1,41 @@
 # Media and press. Newest first. Each item needs a title and a link;
-# source and date are optional.
-- source: NSF Press Release
-  title: NSF invests nearly $10M to develop transformative bio-inspired solutions
+# source, date (YYYY-MM-DD) and category are optional.
+- title: NJIT Researchers Look to Brainless Slime Mold to Rethink Public Transit
+  source: NJIT News
+  date: 2026-11-23
+  category: Work highlighted
+  link: https://news.njit.edu/njit-researchers-look-brainless-slime-mold-rethink-public-transit
+
+- title: "'Think of It As a Brain.' Microcontroller From NJIT Is Tiny But Mighty"
+  source: NJIT News
+  date: 2026-11-18
+  category: Work highlighted
+  link: https://news.njit.edu/think-it-brain-microcontroller-njit-tiny-mighty
+
+- title: NJIT Students' Plan to Power the Moon with Swarm Robots Wins NASA Prize
+  source: NJIT News
+  date: 2026-09-22
+  category: Student success
+  link: https://news.njit.edu/njit-students-plan-power-moon-swarm-robots-wins-nasa-prize
+
+- title: Lindsay Burke, May '26 Grad, Simplifies Bus Routes and Earns Doctoral Spot at Michigan
+  source: NJIT News
+  date: 2026-07-16
+  category: Student success
+  link: https://news.njit.edu/lindsay-burke-may-26-grad-simplifies-bus-routes-and-earns-doctoral-spot-michigan
+
+- title: NJIT, with NSF Funding, Will Develop Robotic System to Speed Disaster Recovery
+  source: NJIT News
+  date: 2025-09-22
+  category: Grant highlighted
+  link: https://news.njit.edu/njit-5m-nsf-will-develop-robotic-system-speed-disaster-recovery
+
+- title: NSF Invests to Develop Transformative Bio-Inspired Solutions
+  source: NSF Press Release
+  category: Grant highlighted
   link: https://new.nsf.gov/funding/initiatives/convergence-accelerator/updates/nsf-invests-develop-transformative-bio-inspired-solutions
+
+- title: Defusing Disaster
+  source: NJIT Magazine
+  category: Faculty profile
+  link: https://magazine.njit.edu/defusing-disaster

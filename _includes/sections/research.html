@@ -7,10 +7,25 @@
       <div class="prose">{{ s.text | markdownify }}</div>
       {%- if s.image -%}<img class="split-image" src="{{ s.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
     </div>
-    <div class="pub-list">
-      {%- for pub in pubs -%}
-        {% include publication.html pub=pub %}
-      {%- endfor -%}
+    {%- if s.questions -%}
+      <div class="question-grid">
+        {%- for q in s.questions -%}
+          <article class="question">
+            <i class="{{ q.icon | default: 'fa-solid fa-lightbulb' }}"></i>
+            <h3>{{ q.title }}</h3>
+            <p>{{ q.question }}</p>
+          </article>
+        {%- endfor -%}
+      </div>
+    {%- endif -%}
+    {%- if s.publications_intro -%}<p class="section-lead">{{ s.publications_intro }}</p>{%- endif -%}
+    <div class="scroller" data-scroller>
+      {% include scroll-buttons.html label="publications" %}
+      <div class="scroll-track pub-track" tabindex="0" aria-label="Publications, scroll sideways for more">
+        {%- for pub in pubs -%}
+          {% include publication.html pub=pub %}
+        {%- endfor -%}
+      </div>
     </div>
   </div>
 </section>

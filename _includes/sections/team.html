@@ -3,20 +3,36 @@
   <div class="container">
     <h2 class="section-title">{{ s.title }}</h2>
     {%- if s.text -%}<div class="prose section-lead center">{{ s.text | markdownify }}</div>{%- endif -%}
-    {%- for role in site.data.roles -%}
-      {%- assign members = site.data.people | where: "role", role.id -%}
-      {%- if members.size > 0 -%}
-        <h3 class="group-title">{{ role.heading }}</h3>
-        {%- if role.compact -%}
-          <ul class="alumni-list">
-            {%- for p in members -%}
-              <li><strong>{{ p.name }}</strong><span>{{ p.title }}</span></li>
-            {%- endfor -%}
-          </ul>
-        {%- else -%}
-          <div class="people-grid">
+    {%- comment -%} current members: one sideways-scrolling row, in the group order of roles.yaml {%- endcomment -%}
+    <div class="scroller" data-scroller>
+      {% include scroll-buttons.html label="team members" %}
+      <div class="scroll-track people-track" tabindex="0" aria-label="Lab members, scroll sideways for more">
+        {%- for role in site.data.roles -%}
+          {%- unless role.compact -%}
+            {%- assign members = site.data.people | where: "role", role.id -%}
             {%- for p in members -%}
               {% include person.html person=p %}
+            {%- endfor -%}
+          {%- endunless -%}
+        {%- endfor -%}
+      </div>
+    </div>
+    {%- for role in site.data.roles -%}
+      {%- if role.compact -%}
+        {%- assign members = site.data.people | where: "role", role.id -%}
+        {%- if members.size > 0 -%}
+          <h3 class="group-title">{{ role.heading }}</h3>
+          <div class="highlight-grid" tabindex="0" aria-label="{{ role.heading }}, scroll for more">
+            {%- for p in members -%}
+              <article class="highlight">
+                <h4>{{ p.name }}</h4>
+                {%- if p.years -%}<p class="highlight-years">{{ p.years }}</p>{%- endif -%}
+                {%- if p.title -%}<p class="highlight-years">{{ p.title }}</p>{%- endif -%}
+                {%- if p.highlights -%}
+                  <ul>{%- for h in p.highlights -%}<li>{{ h | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{%- endfor -%}</ul>
+                {%- endif -%}
+                {%- if p.now -%}<p class="highlight-now"><i class="fa-solid fa-arrow-right"></i> Now: {{ p.now }}</p>{%- endif -%}
+              </article>
             {%- endfor -%}
           </div>
         {%- endif -%}

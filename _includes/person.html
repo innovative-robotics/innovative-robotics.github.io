@@ -26,7 +26,24 @@
   </div>
   <div class="pub-tray" id="{{ tray_id }}" aria-hidden="true">
     <div class="pub-tray-inner">
-      {%- if mine.size > 0 -%}
+      {%- assign orcid = p.links.orcid | default: p.orcid | split: "/" | last -%}
+      {%- assign oa = nil -%}
+      {%- if orcid -%}{%- assign oa = site.data.person_publications[orcid] -%}{%- endif -%}
+      {%- if oa and oa.recent.size > 0 -%}
+        {%- comment -%} from OpenAlex via the person's ORCID (refreshed weekly) {%- endcomment -%}
+        <h4>Most recent</h4>
+        <ol>
+          {%- for c in oa.recent -%}
+            <li><a href="{{ c.link }}">{{ c.title }}</a> <span>{{ c.year }}</span></li>
+          {%- endfor -%}
+        </ol>
+        <h4>Most cited</h4>
+        <ol>
+          {%- for c in oa.cited -%}
+            <li><a href="{{ c.link }}">{{ c.title }}</a> <span>{{ c.cited_by }} citations</span></li>
+          {%- endfor -%}
+        </ol>
+      {%- elsif mine.size > 0 -%}
         <h4>Most recent</h4>
         <ol>
           {%- for c in recent limit: 3 -%}
@@ -46,7 +63,7 @@
   </div>
   <div class="person-body">
     <h4 class="person-name">{{ p.name }}</h4>
-    <p class="person-title">{{ p.title }}</p>
+    <p class="person-title">{{ p.title }}{% if p.since %}<span class="person-since"> · since {{ p.since }}</span>{% endif %}</p>
     <div class="person-bio">{{ p.bio | markdownify }}</div>
     {%- if p.links -%}
       <div class="person-links">

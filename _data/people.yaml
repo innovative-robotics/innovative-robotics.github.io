@@ -50,6 +50,8 @@
   since: 2024
   bio: |
     Myungjin joined the lab as a Postdoctoral Scholar in 2024 after receiving his PhD from Ohio State University. He works on energy-aware teams of heterogeneous robots, and presented "Energy-Aware Teaming by an Agile Explorer and a Solar-Powered Mothership" at IEEE IROS 2026.
+  links:
+    orcid: 0000-0001-5530-0105
 
 - name: Mohammad Katibeh
   role: postdoc
@@ -57,16 +59,20 @@
   since: 2025
   bio: |
     Mohammad joined the lab as a Postdoctoral Scholar in 2025. He presented "Shape Reconstruction of Robot Swarms via Vibration-Based Contact Sensing and Wireless Communication" at IEEE IROS 2026, and contributed to Kastor, a self-assembling robotic conveyor system for construction-site waste removal, presented at DARS 2026.
+  links:
+    orcid: 0000-0003-3742-2656
 
 # --- PhD students -------------------------------------------------------------
 
-- name: Arman Rashidioun
-  also_published_as: ["Mohammadali Rashidioun", "Mohamadali Rashidioun", "Mohammad Ali Rashidioun"]
+- name: Mohammadali Rashidioun
+  also_published_as: ["Mohamadali Rashidioun", "Mohammad Ali Rashidioun", "Arman Rashidioun"]
   role: phd
   title: PhD Student
   since: 2024
   bio: |
-    Arman (Mohammad Ali) joined the lab as a PhD student in 2024. He won the 2026 NJIT GSA 3-Minute Research Presentation competition and is first author of "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure" (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery networks (IROS 2026).
+    Mohammadali joined the lab as a PhD student in 2024. He won the 2026 NJIT GSA 3-Minute Research Presentation competition and is first author of "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure" (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery networks (IROS 2026).
+  links:
+    orcid: 0009-0004-7053-3678
 
 - name: Roberto Torres
   role: phd
@@ -74,6 +80,8 @@
   since: 2024
   bio: |
     Roberto joined the lab as an undergraduate in 2022, completed his M.S. here in 2024 with a thesis on self-assembling robot tiles for disaster applications, and started his PhD in 2024. He received an ASCENDR Fellowship in 2026 and leads ChromaClimber, a light-controlled wall-climbing robot swarm presented at IEEE IROS 2026.
+  links:
+    orcid: 0009-0002-3258-3290
 
 # --- Highlighted undergraduate students (from Dr. Swissler's CV) -------------
 

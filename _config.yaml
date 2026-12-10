@@ -21,7 +21,7 @@ links:
     url: mailto:petras.swissler@njit.edu
   - name: Google Scholar
     icon: fa-brands fa-google-scholar
-    url: https://scholar.google.com/scholar?q=%22Petras+Swissler%22
+    url: https://scholar.google.com/citations?user=-0QxNlEAAAAJ
   - name: GitHub
     icon: fa-brands fa-github
     url: https://github.com/innovative-robotics

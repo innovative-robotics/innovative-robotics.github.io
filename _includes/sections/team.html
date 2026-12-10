@@ -22,7 +22,7 @@
         {%- assign members = site.data.people | where: "role", role.id -%}
         {%- if members.size > 0 -%}
           <h3 class="group-title">{{ role.heading }}</h3>
-          <div class="highlight-grid">
+          <div class="highlight-grid" tabindex="0" aria-label="{{ role.heading }}, scroll for more">
             {%- for p in members -%}
               <article class="highlight">
                 <h4>{{ p.name }}</h4>

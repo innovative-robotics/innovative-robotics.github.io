@@ -170,8 +170,8 @@ main > section.section:nth-of-type(odd) .scroller { --fade: var(--paper-alt); }
 .person-links a { color: var(--ink); }
 .person-links a:hover { color: var(--red); }
 .person-since { color: var(--ink-soft); font-weight: 500; }
-.highlight-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; align-items: start; }
-.highlight { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+.highlight-grid { max-height: 560px; overflow-y: auto; padding: 4px 8px 4px 2px; scroll-snap-type: y proximity; overscroll-behavior-y: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-block: 14px; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; align-items: start; }
+.highlight { scroll-snap-align: start; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
 .highlight h4 { font-size: 1.02rem; margin: 0 0 2px; }
 .highlight-years { color: var(--red); font-weight: 600; font-size: 0.82rem; margin: 0 0 8px; }
 .highlight ul { margin: 0; padding-left: 18px; font-size: 0.88rem; color: var(--ink-soft); }

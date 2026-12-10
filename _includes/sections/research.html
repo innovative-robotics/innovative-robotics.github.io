@@ -1,0 +1,16 @@
+{%- assign s = include.section -%}
+{%- assign pubs = site.data.citations | sort: "date" | reverse -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container">
+    <h2 class="section-title">{{ s.title }}</h2>
+    <div class="split">
+      <div class="prose">{{ s.text | markdownify }}</div>
+      {%- if s.image -%}<img class="split-image" src="{{ s.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
+    </div>
+    <div class="pub-list">
+      {%- for pub in pubs -%}
+        {% include publication.html pub=pub %}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>

@@ -1,73 +1,56 @@
-### basic settings
+# ---------------------------------------------------------------------------
+# SITE-WIDE SETTINGS
+# Edit the values below to change the lab name, contact email and footer links.
+# The page content itself lives in the _data/ folder (see UPDATING.md).
+# ---------------------------------------------------------------------------
 
-# site properties and page defaults
 title: Swissler Innovative Robotics Lab
-description: The homepage for the Swissler Innovative Robotics Lab, a robotics research laboratory, based in the New Jersey Institute of Technology, exploring the collective behaviors and self-assembly of robot swarms.
+short_title: Innovative Robotics Lab
+description: >-
+  The homepage for the Swissler Innovative Robotics Lab, a robotics research
+  laboratory, based in the New Jersey Institute of Technology, exploring the
+  collective behaviors and self-assembly of robot swarms.
 logo: images/logo.svg
-header: images/banner.jpg
-footer: images/banner.jpg
-baseurl: ""
+banner: images/banner.jpg
+email: petras.swissler@njit.edu
 
-# site social media and other links
+# Icons shown in the footer. Use full web addresses. Delete a line to hide it.
 links:
-  email: petras.swissler@njit.edu
-  google-scholar: Petras Swissler
-  github: swissler-lab
-  #twitter: YourLabHandle
-  #instagram: YourLabHandle
-  #youtube: YourLabChannel
+  - name: Email
+    icon: fa-solid fa-envelope
+    url: mailto:petras.swissler@njit.edu
+  - name: Google Scholar
+    icon: fa-brands fa-google-scholar
+    url: https://scholar.google.com/scholar?q=%22Petras+Swissler%22
+  - name: GitHub
+    icon: fa-brands fa-github
+    url: https://github.com/innovative-robotics
 
-### advanced settings
+# ---------------------------------------------------------------------------
+# Technical settings (you normally don't need to touch anything below)
+# ---------------------------------------------------------------------------
+baseurl: ""
+markdown: kramdown
+theme: null
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - UPDATING.md
+  - LICENSE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .pages.yml
+  - auto-cite
+  - old-pages/README.md
 
-# automatic citations
+# automatic citations: the "Auto Cite" GitHub Action reads _data/sources.yaml
+# and writes the full publication details to _data/citations.yaml
 auto-cite:
   plugins:
     - name: sources
       input:
         - ../_data/sources.yaml
   output: ../_data/citations.yaml
-
-# default front matter parameters for markdown files
-defaults:
-  # all markdown files
-  - scope:
-      path: ""
-    values:
-      layout: default
-  # markdown files in /_members
-  - scope:
-      type: "members"
-    values:
-      layout: member
-  # markdown files in /_posts
-  - scope:
-      type: "posts"
-    values:
-      layout: post
-
-# collections
-collections:
-  members:
-    output: true
-
-# sass settings
-sass:
-  sass_dir: css
-
-# syntax highlighting
-highlighter: rouge
-
-# plugins
-plugins:
-  - jekyll-redirect-from
-  - jekyll-feed
-  - jekyll-sitemap
-  # - jekyll-github-metadata
-  # - jekyll-avatar
-  # - jekyll-gist
-  # - jekyll-mentions
-  # - jekyll-relative-links
-  # - jemoji
-
-# jekyll theme
-theme: null

@@ -1,0 +1,13 @@
+# Facilities and resources shown in the Resources section.
+- title: Lab space
+  subtitle: Where members of the lab can do their work
+  image: images/lab_image.jpg
+  description: Still under construction, this ~700 sqft facility will house soldering benches, 3d printers, and workspaces for all students interested in working in our lab.
+  tags: [facility]
+
+- title: NJIT Makerspace
+  subtitle: An advanced manufacturing facility
+  image: images/photo_makerspace.jpg
+  link: https://www.njitmakerspace.com/
+  description: As part of the NJIT community, we have access to the NJIT makerspace, a 10,000 square-foot rapid prototyping and collaboration facility packed with sophisticated and state-of-the-art manufacturing facilities.
+  tags: [resource]

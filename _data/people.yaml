@@ -1,0 +1,131 @@
+# ---------------------------------------------------------------------------
+# PEOPLE
+#
+# One entry per person. Copy an existing block to add someone new.
+#
+#   name:   full name. This is also how their publications are found: any
+#           paper in the publication list with this exact author name shows
+#           up under their "Publications" button.
+#   also_published_as: (optional) other spellings of their name used on
+#           papers, e.g. ["P. Swissler"].
+#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool, alumni
+#           (this decides which group they appear in; groups are named in
+#           _data/roles.yaml)
+#   title:  the short line under their name
+#   photo:  path to their picture in the images/members folder. Square photos
+#           look best. Leave out to use the placeholder.
+#   bio:    a sentence or two about them
+#   links:  (optional) email, orcid, github, linkedin, website - full web
+#           addresses, or just the address for email / the number for orcid
+#
+# To move someone to the alumni list, change their role to: alumni
+# ---------------------------------------------------------------------------
+
+- name: Petras Swissler
+  role: pi
+  title: Principal Investigator
+  photo: images/members/pswissler.jpg
+  bio: |
+    Petras is an Assistant Professor in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+    He received his Ph.D. and M.S. degrees from Northwestern University and his B.S. from the Rose-Hulman Institute of Technology.
+    Some of his more notable work includes the FireAnt series of robots and the ReactiveBuild algorithm.
+  links:
+    email: petras.swissler@njit.edu
+    orcid: 0000-0002-8528-4449
+
+- name: Myungjin Jung
+  role: postdoc
+  title: Postdoctoral Scholar
+  bio: Myungjin is a Postdoctoral Scholar. He received his PhD from Ohio State University.
+
+- name: Arman Rashidioun
+  role: phd
+  title: PhD Student
+  bio: Arman is a 1st year PhD student.
+
+- name: Roberto Torres
+  role: phd
+  title: PhD Student
+  bio: Roberto is a 1st year PhD student who has been working in the lab since he was an undergraduate student in the NJIT robotics team.
+
+- name: Kemi Folami
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Kemi is a 1st year Undergraduate in the department of Electrical Engineering at the New Jersey Institute of Technology.
+
+- name: Kevin Navarro
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Kevin is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Lindsay Burke
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Lindsay is a 3rd year Undergraduate in the department of Computer Science at the New Jersey Institute of Technology.
+
+- name: Nicholas Sahu
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Nick is a 3rd year Undergraduate in the department of Data Science at the New Jersey Institute of Technology.
+
+- name: Oscar Zamora
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Oscar is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Tatiana Mejia
+  role: undergrad
+  title: Undergraduate Researcher
+  bio: Tatiana is a 2nd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+# --- Alumni (former members) -------------------------------------------------
+
+- name: Daniel Sabogal Olarte
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Dan graduated from NJIT in the department of Mechanical and Industrial Engineering last year but returned to try out his hand at research.
+
+- name: Joshua Charles
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Joshua is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Karl Sales
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Karl is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Matheus Luiz Cardoso
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Matheus is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Raaid Kabir
+  role: alumni
+  title: Undergraduate Researcher
+  photo: images/members/rkabir.jpg
+  bio: |
+    Raaid Kabir is a 4th year Undergraduate in the department of Electrical and Computer Engineering at the New Jersey Institute of Technology.
+
+    Raaid brings a diverse educational background and expertise in robotics, machine learning, and hardware, positioning them at the forefront of interdisciplinary research and development.
+
+    In addition to his academic endeavors, Raaid enjoys engaging in outdoor exploration, culinary exploration, and immersive gaming experiences, with a particular interest in video games developed by FromSoftware.
+  links:
+    email: rk798@njit.edu
+    github: https://github.com/raaidkabir
+    linkedin: https://www.linkedin.com/in/raaid-kabir/
+
+- name: Rajan Bhanderi
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Rajan is a 4th year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Siddiq Mohammad
+  role: alumni
+  title: Masters Student Researcher
+  bio: Siddiq is a 2nd year Masters in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
+
+- name: Victoria Almeyda
+  role: alumni
+  title: Undergraduate Researcher
+  bio: Victoria is a 3rd year Undergraduate in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.

@@ -1,0 +1,145 @@
+# ---------------------------------------------------------------------------
+# PAGE SECTIONS
+#
+# The website is one scrolling page. Each entry below is one section, shown
+# in the order listed here. To move a section, move its whole block up or down.
+#
+#   id:       short name used in links (e.g. #team). Don't change it unless
+#             you also update any links that point to it.
+#   type:     which layout to use. Don't change it.
+#   menu:     the label in the top menu. Leave it out to keep the section
+#             off the menu (it still appears on the page).
+#   hidden:   set to true to hide the whole section without deleting it.
+#   title:    the heading shown on the page.
+#   text:     paragraphs of text. Markdown works: **bold**, *italic*,
+#             [link text](https://example.com). Leave a blank line
+#             between paragraphs.
+#
+# The lists (people, publications, videos, news, resources, funding) live in
+# their own files in this same folder.
+# ---------------------------------------------------------------------------
+
+- id: about
+  type: about
+  menu: About
+  title: Making cool robots to solve real-world problems
+  contact_button: Feel free to reach out!
+  text: |
+    The IRL is an academic research laboratory at NJIT that focuses on developing real-world, novel robotic systems.
+    Key to developing these robots is the question of "so what." Why develop robots that are able to build bridges out of their own bodies? Why look at ways that robots can adapt their configuration based on unexpected environments?
+    Ultimately: we want these robots to improve the lives of people across the world.
+    Our work aims to establish a blueprint for how robots can be used to address these real-world issues.
+
+    If this sounds interesting to you and you'd like to work in this lab, email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu) or click the button above.
+    The New Jersey Institute of Technology is an R1 public research university located about 30 minutes by train from Manhattan and provides ample opportunities for students to apply themselves and explore robotics.
+  buttons:
+    - text: See our lab's GitHub
+      icon: fa-brands fa-github
+      url: https://github.com/innovative-robotics/
+    - text: Learn about NJIT
+      icon: fa-solid fa-book
+      url: https://mie.njit.edu/
+    - text: Lab Knowledge Base
+      icon: fa-solid fa-book
+      url: https://swissler-innovative-robotics-lab.gitbook.io/lab-onboarding/
+  # The group photo shown in this section
+  photo: images/Group.jpg
+  photo_title: Our Team
+  photo_caption: >-
+    The core of the lab includes (left to right) our Postdoc Myungjin Jung,
+    Ph.D. students Roberto Torres and Arman Rashidioun, as well as Dr. Swissler.
+    We are always welcoming of new students, just reach out to one of our
+    members or attend one of our swarm paper discussions.
+
+- id: videos
+  type: videos
+  title: Examples of what we work on
+  # The videos themselves are listed in _data/videos.yaml
+
+- id: research
+  type: research
+  menu: Research
+  title: Our Research
+  image: images/wrench.png
+  text: |
+    Our focus is the full-stack development of robotic systems. This includes everything from conceptualizing new robot mechanisms, to the building and design of robotic systems, to the development of algorithms that these new robots can use.
+
+    Below are listed the publications of our lab members.
+  # The publications themselves are listed in _data/publications.yaml
+
+- id: team
+  type: team
+  menu: Team
+  title: Team
+  text: |
+    Interested in robotics? Want to do research? Email [petras.swissler@njit.edu](mailto:petras.swissler@njit.edu)
+  # People are listed in _data/people.yaml
+
+- id: openings
+  type: text
+  menu: Join Us
+  hidden: true   # change to false to show this section again
+  title: Open Positions
+  text: |
+    ### Student Researcher
+
+    I am always open to giving students the opportunity to engage with robotics research. If you are an undergraduate or Master's student interested in robotics feel free to reach out.
+
+    - Willingness to learn new disciplines a must
+    - Experience with mechatronic systems a plus
+    - Experience programming a plus
+
+    ### PhD Student, Mechanical Engineering
+
+    We are looking for a new PhD student who is interested in developing novel robot hardware to explore new challenges.
+
+    - Willingness to learn new disciplines a must
+    - Experience with mechatronic systems a plus
+    - Experience programming a plus
+    - Fully-funded position
+
+    [Apply Now](https://www.njit.edu/admissions/how-apply-graduate-admissions)
+
+- id: resources
+  type: resources
+  menu: Resources
+  title: Lab Resources
+  image: images/tools.jpg
+  text: |
+    This lab's greatest assets are the people who bring robot concepts into reality. Every effort is made to ensure that students and researchers have the tools they need to make that happen.
+
+    The lab has a dedicated room full of workbenches, 3D printers, and mechatronics equipment. Swing by ME333K if you want to check it out!
+    The lab has access to state-of-the-art manufacturing equipment thanks to the expansive NJIT maker space.
+  # The facilities themselves are listed in _data/resources.yaml
+
+- id: news
+  type: news
+  menu: News
+  title: Media and press announcements regarding work in this lab
+  # News items are listed in _data/news.yaml
+
+- id: funding
+  type: funding
+  title: Funding
+  text: Our work is made possible by funding from
+  # Sponsors are listed in _data/funding.yaml
+
+- id: contact
+  type: contact
+  menu: Contact
+  title: Contact
+  text: |
+    Our lab is part of the [Department of Mechanical Engineering](https://mie.njit.edu/), at the [New Jersey Institute of Technology](https://www.njit.edu/).
+    We are located on the 3rd floor of the [Mechanical Engineering Building](https://goo.gl/maps/ZpJhooYS4y34N8oV6).
+  map_link: https://goo.gl/maps/ZpJhooYS4y34N8oV6
+  address: |
+    New Jersey Institute of Technology
+    Mechanical and Industrial Engineering Center
+    Suite 204
+    University Heights
+    Newark, New Jersey 07102
+  photos:
+    - image: images/photo_njit.jpg
+      caption: New Jersey Institute of Technology
+    - image: images/photo_medept.jpg
+      caption: Department of Mechanical and Industrial Engineering

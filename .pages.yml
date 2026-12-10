@@ -1,0 +1,116 @@
+# Configuration for Pages CMS (https://pagescms.org), an optional, free
+# point-and-click editor for this website. Sign in at https://app.pagescms.org
+# with GitHub, pick this repository, and edit the lists below as forms.
+# Saving in Pages CMS commits to GitHub, and the site updates a minute later.
+
+media:
+  input: images
+  output: /images
+
+settings:
+  content:
+    merge: true   # keep any fields not listed here untouched
+
+content:
+  - name: people
+    label: People
+    type: file
+    path: _data/people.yaml
+    list: true
+    fields:
+      - { name: name, label: Full name, type: string, required: true }
+      - name: role
+        label: Group
+        type: select
+        options:
+          values: [pi, postdoc, phd, masters, undergrad, highschool, alumni]
+      - { name: title, label: Title (shown under name), type: string }
+      - { name: photo, label: Photo (square works best), type: image }
+      - { name: bio, label: Bio, type: text }
+      - { name: also_published_as, label: Other spellings of name on papers, type: string, list: true }
+      - name: links
+        label: Links
+        type: object
+        fields:
+          - { name: email, type: string }
+          - { name: orcid, label: ORCID iD, type: string }
+          - { name: scholar, label: Google Scholar URL, type: string }
+          - { name: github, label: GitHub URL, type: string }
+          - { name: linkedin, label: LinkedIn URL, type: string }
+          - { name: website, label: Website URL, type: string }
+
+  - name: publications
+    label: Publications (add a DOI)
+    type: file
+    path: _data/sources.yaml
+    list: true
+    fields:
+      - { name: id, label: DOI, type: string, required: true }
+      - { name: image, label: Image URL, type: string }
+      - name: extra-links
+        label: Extra links
+        type: object
+        list: true
+        fields:
+          - name: type
+            type: select
+            options:
+              values: [source, preprint, video]
+          - { name: link, label: URL, type: string }
+          - { name: text, label: Button text, type: string }
+      - { name: tags, type: string, list: true }
+
+  - name: sections
+    label: Page sections (text and order)
+    type: file
+    path: _data/sections.yaml
+    list: true
+    fields:
+      - { name: id, label: ID (don't change), type: string }
+      - { name: menu, label: Menu label (blank = not in menu), type: string }
+      - { name: hidden, label: Hide this section, type: boolean }
+      - { name: title, label: Heading, type: string }
+      - { name: text, label: Text, type: text }
+
+  - name: videos
+    label: Videos
+    type: file
+    path: _data/videos.yaml
+    list: true
+    fields:
+      - { name: youtube, label: YouTube video code, type: string, required: true }
+      - { name: title, type: string }
+
+  - name: news
+    label: News & press
+    type: file
+    path: _data/news.yaml
+    list: true
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: link, label: URL, type: string }
+      - { name: source, type: string }
+      - { name: date, type: date }
+
+  - name: resources
+    label: Resources
+    type: file
+    path: _data/resources.yaml
+    list: true
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: subtitle, type: string }
+      - { name: image, type: image }
+      - { name: link, label: URL, type: string }
+      - { name: description, type: text }
+      - { name: tags, type: string, list: true }
+
+  - name: funding
+    label: Funding
+    type: file
+    path: _data/funding.yaml
+    list: true
+    fields:
+      - { name: name, type: string, required: true }
+      - { name: logo, type: image }
+      - { name: link, label: URL, type: string }

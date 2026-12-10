@@ -1,0 +1,62 @@
+{%- assign p = include.person -%}
+{%- comment -%} find this person's papers in the publication list by author name {%- endcomment -%}
+{%- assign mine = "" | split: "" -%}
+{%- for c in site.data.citations -%}
+  {%- assign hit = false -%}
+  {%- if c.authors contains p.name -%}{%- assign hit = true -%}{%- endif -%}
+  {%- for alias in p.also_published_as -%}
+    {%- if c.authors contains alias -%}{%- assign hit = true -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if hit -%}{%- assign mine = mine | push: c -%}{%- endif -%}
+{%- endfor -%}
+{%- assign recent = mine | sort: "date" | reverse -%}
+{%- assign cited = mine | sort: "cited_by" | reverse -%}
+{%- assign tray_id = p.name | slugify | prepend: "pubs-" -%}
+<article class="person">
+  <div class="person-photo">
+    {%- if p.photo -%}
+      <img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">
+    {%- else -%}
+      {%- assign parts = p.name | split: " " -%}
+      <div class="avatar" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</div>
+    {%- endif -%}
+    <button class="pub-toggle" type="button" aria-expanded="false" aria-controls="{{ tray_id }}">
+      <i class="fa-solid fa-book-open"></i> Publications <i class="fa-solid fa-chevron-down chev"></i>
+    </button>
+  </div>
+  <div class="pub-tray" id="{{ tray_id }}" aria-hidden="true">
+    <div class="pub-tray-inner">
+      {%- if mine.size > 0 -%}
+        <h4>Most recent</h4>
+        <ol>
+          {%- for c in recent limit: 3 -%}
+            <li><a href="{{ c.link }}">{{ c.title }}</a> <span>{{ c.date | date: "%Y" }}</span></li>
+          {%- endfor -%}
+        </ol>
+        <h4>Most cited</h4>
+        <ol>
+          {%- for c in cited limit: 3 -%}
+            <li><a href="{{ c.link }}">{{ c.title }}</a> <span>{% if c.cited_by > 0 %}{{ c.cited_by }} citations{% else %}{{ c.date | date: "%Y" }}{% endif %}</span></li>
+          {%- endfor -%}
+        </ol>
+      {%- else -%}
+        <p class="muted">No publications listed yet.</p>
+      {%- endif -%}
+    </div>
+  </div>
+  <div class="person-body">
+    <h4 class="person-name">{{ p.name }}</h4>
+    <p class="person-title">{{ p.title }}</p>
+    <div class="person-bio">{{ p.bio | markdownify }}</div>
+    {%- if p.links -%}
+      <div class="person-links">
+        {%- if p.links.email -%}<a href="mailto:{{ p.links.email }}" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>{%- endif -%}
+        {%- if p.links.orcid -%}<a href="{% unless p.links.orcid contains 'orcid.org' %}https://orcid.org/{% endunless %}{{ p.links.orcid }}" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>{%- endif -%}
+        {%- if p.links.github -%}<a href="{{ p.links.github }}" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>{%- endif -%}
+        {%- if p.links.linkedin -%}<a href="{{ p.links.linkedin }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>{%- endif -%}
+        {%- if p.links.scholar -%}<a href="{{ p.links.scholar }}" aria-label="Google Scholar"><i class="fa-brands fa-google-scholar"></i></a>{%- endif -%}
+        {%- if p.links.website -%}<a href="{{ p.links.website }}" aria-label="Website"><i class="fa-solid fa-globe"></i></a>{%- endif -%}
+      </div>
+    {%- endif -%}
+  </div>
+</article>

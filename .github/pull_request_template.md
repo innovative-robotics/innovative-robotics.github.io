@@ -1,8 +1,3 @@
-<!-- 
-
-This website is built upon Lab Website Template.
-Please read its documentation carefully before submitting your changes:
-
-https://github.com/greenelab/lab-website-template/wiki
-
+<!--
+To learn how the site's content is organised, see UPDATING.md.
 -->

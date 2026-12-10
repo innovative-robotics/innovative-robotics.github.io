@@ -1,0 +1,18 @@
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="{{ '/#top' | relative_url }}">
+      <img src="{{ site.logo | relative_url }}" alt="" class="brand-logo">
+      <span class="brand-text">{{ site.title }}</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <nav id="menu" class="menu">
+      {%- for section in site.data.sections -%}
+        {%- if section.menu and section.hidden != true -%}
+          <a href="{{ '/' | relative_url }}#{{ section.id }}" data-section="{{ section.id }}">{{ section.menu }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </nav>
+  </div>
+</header>

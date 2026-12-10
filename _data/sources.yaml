@@ -1,3 +1,22 @@
+# ---------------------------------------------------------------------------
+# PUBLICATIONS
+#
+# To add a paper, add a block with its DOI as the id. That's all that is
+# required: within a few minutes the "Auto Cite" GitHub Action looks up the
+# title, authors, journal and date and adds it to the site (it writes the
+# result into citations.yaml; don't edit that file by hand).
+#
+#   id:          the DOI, e.g. 10.1109/LRA.2023.3290796
+#   image:       (optional) web address of a picture for the paper
+#   extra-links: (optional) buttons under the paper, each with
+#                type (source / preprint / video), link and text
+#   tags:        (optional) keywords shown on the paper
+#
+# A paper appears under a team member's "Publications" button when one of its
+# authors matches that person's name in people.yaml.
+# Citation counts (for "most cited") are refreshed automatically every Monday.
+# ---------------------------------------------------------------------------
+
 - id: 10.1109/LRA.2023.3290796
   image: https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7083369/10153452/10168247/swiss1-3290796-large.gif
   extra-links:

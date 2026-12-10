@@ -1,0 +1,24 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container">
+    <h2 class="section-title">{{ s.title }}</h2>
+    <div class="contact-grid">
+      <div class="prose">
+        {{ s.text | markdownify }}
+        <div class="button-row">
+          <a class="button button-primary" href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> {{ site.email }}</a>
+          {%- if s.map_link -%}<a class="button button-outline" href="{{ s.map_link }}" title="Our location on Google Maps for easy navigation"><i class="fa-solid fa-map-location-dot"></i> Google Maps</a>{%- endif -%}
+        </div>
+        {%- if s.address -%}
+          <h3><i class="fa-solid fa-mail-bulk"></i> Mailing Address</h3>
+          <address>{{ s.address | strip | newline_to_br }}</address>
+        {%- endif -%}
+      </div>
+      <div class="photo-pair">
+        {%- for p in s.photos -%}
+          <figure><img src="{{ p.image | relative_url }}" alt="{{ p.caption }}" loading="lazy"><figcaption>{{ p.caption }}</figcaption></figure>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>

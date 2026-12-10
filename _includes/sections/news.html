@@ -1,0 +1,18 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="section">
+  <div class="container narrow">
+    <h2 class="section-title">{{ s.title }}</h2>
+    {%- if s.text -%}<div class="prose section-lead">{{ s.text | markdownify }}</div>{%- endif -%}
+    <ul class="news-list">
+      {%- for n in site.data.news -%}
+        <li>
+          <i class="fa-regular fa-newspaper"></i>
+          <div>
+            {%- if n.source or n.date -%}<span class="news-meta">{{ n.source }}{% if n.source and n.date %} &middot; {% endif %}{% if n.date %}{{ n.date | date: "%B %Y" }}{% endif %}</span>{%- endif -%}
+            <a href="{{ n.link }}">{{ n.title }}</a>
+          </div>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+{%- assign s = include.section -%}
+<section id="{{ s.id }}" class="hero" style="--hero-image: url('{{ site.banner | relative_url }}')">
+  <div class="hero-inner container">
+    <p class="eyebrow">{{ site.title }} &middot; NJIT</p>
+    <h1>{{ s.title }}</h1>
+    <div class="button-row">
+      <a class="button button-primary" href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> {{ s.contact_button | default: "Get in touch" }}</a>
+      <a class="button button-ghost" href="#research">Explore our research <i class="fa-solid fa-arrow-down"></i></a>
+    </div>
+  </div>
+</section>
+<section class="section intro">
+  <div class="container intro-grid">
+    <div class="prose">
+      {{ s.text | markdownify }}
+      <div class="button-row">
+        {%- for b in s.buttons -%}
+          <a class="button button-outline" href="{{ b.url }}"><i class="{{ b.icon | default: 'fa-solid fa-link' }}"></i> {{ b.text }}</a>
+        {%- endfor -%}
+      </div>
+    </div>
+    {%- if s.photo -%}
+    <figure class="feature-card">
+      <a href="#team"><img src="{{ s.photo | relative_url }}" alt="{{ s.photo_title }}" loading="lazy"></a>
+      <figcaption>
+        <h3>{{ s.photo_title }}</h3>
+        <p>{{ s.photo_caption }}</p>
+        <a class="text-link" href="#team">Meet our team <i class="fa-solid fa-arrow-right"></i></a>
+      </figcaption>
+    </figure>
+    {%- endif -%}
+  </div>
+</section>

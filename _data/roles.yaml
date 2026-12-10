@@ -1,35 +1,17 @@
-pi:
-  icon: fas fa-microscope
-  text: Principal Investigator
-
-postdoc:
-  icon: fas fa-glasses
-  text: Postdoctoral Researcher
-
-phd:
-  icon: fas fa-user-graduate
-  text: PhD Student
-
-master:
-  icon: fas fa-user-graduate
-  text: Masters Student
-
-undergrad:
-  icon: fas fa-user-graduate
-  text: Undergraduate Student
-
-highschool:
-  icon: fas fa-user-graduate
-  text: High School Student
-
-programmer:
-  icon: fas fa-code
-  text: Programmer
-
-mascot:
-  icon: fas fa-dog
-  text: Mascot
-  
-alumnus:
-  icon: fas fa-graduation-cap
-  text: Former Lab Member
+# The groups on the Team section, in the order they appear.
+# "id" is what you put as a person's role in people.yaml; "heading" is shown on the page.
+- id: pi
+  heading: Principal Investigator
+- id: postdoc
+  heading: Postdoctoral Researchers
+- id: phd
+  heading: PhD Students
+- id: masters
+  heading: Masters Students
+- id: undergrad
+  heading: Undergraduate Researchers
+- id: highschool
+  heading: High School Researchers
+- id: alumni
+  heading: Alumni
+  compact: true   # shown as a simple list of names instead of photo cards

@@ -1,222 +1,103 @@
-# ---------------------------------------------------------------------------
-# PEOPLE
-#
-# One entry per person. Copy an existing block to add someone new.
-#
-#   name:   full name. This is also how their publications are found: any
-#           paper in the publication list with this exact author name shows
-#           up under their "Publications" button.
-#   also_published_as: (optional) other spellings of their name used on
-#           papers, e.g. ["P. Swissler"].
-#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool,
-#           highlighted (this decides which group they appear in; groups are
-#           named in _data/roles.yaml)
-#   title:  the short line under their name
-#   since:  (optional) the year they joined the lab in this role, shown
-#           under their title, e.g. "PhD Student · since 2024"
-#   photo:  path to their picture in the images/members folder. Square photos
-#           look best. Leave out to show their initials.
-#   bio:    a sentence or two about them
-#   links:  (optional) email, orcid, github, linkedin, website - full web
-#           addresses, or just the address for email / the number for orcid.
-#           Adding an ORCID (e.g. orcid: 0000-0002-8528-4449) also fills the
-#           person's Publications button with their newest and most cited
-#           papers, refreshed weekly from OpenAlex.
-#
-# Highlighted Undergraduate Students (role: highlighted) use:
-#   years:  e.g. "2023–2026", or "2024–present" for current students
-#   highlights: a list of accomplishments, one per line
-#   now:    (optional) where they went after graduating
-# ---------------------------------------------------------------------------
-
 - name: Petras Swissler
   role: pi
   title: Principal Investigator
-  photo: images/members/pswissler.jpg
-  bio: |
-    Petras is an Assistant Professor in the department of Mechanical and Industrial Engineering at the New Jersey Institute of Technology.
-    He received his Ph.D. and M.S. degrees from Northwestern University and his B.S. from the Rose-Hulman Institute of Technology.
-    Some of his more notable work includes the FireAnt series of robots and the ReactiveBuild algorithm.
+  photo: /images/petras_swissler.png
+  bio: >
+    Petras is an Assistant Professor in the department of Mechanical and
+    Industrial Engineering at the New Jersey Institute of Technology.
+
+    He received his Ph.D. and M.S. degrees from Northwestern University and his
+    B.S. from the Rose-Hulman Institute of Technology.
+
+    Some of his more notable work includes the FireAnt series of robots and the
+    ReactiveBuild algorithm.
   links:
     email: petras.swissler@njit.edu
     orcid: 0000-0002-8528-4449
     scholar: https://scholar.google.com/citations?user=-0QxNlEAAAAJ
-
-# --- Postdoctoral scholars ----------------------------------------------------
-
+    linkedin: https://www.linkedin.com/in/petras-swissler/
 - name: Myungjin Jung
   role: postdoc
   title: Postdoctoral Scholar
-  since: 2024
-  bio: |
-    Myungjin joined the lab as a Postdoctoral Scholar in 2024 after receiving his PhD from Ohio State University. He works on energy-aware teams of heterogeneous robots, and presented "Energy-Aware Teaming by an Agile Explorer and a Solar-Powered Mothership" at IEEE IROS 2026.
+  bio: >
+    Myungjin joined the lab as a Postdoctoral Scholar in 2024 after receiving
+    his PhD from Ohio State University. He presented the abstract, "Energy-Aware
+    Teaming by an Agile Explorer and a Solar-Powered Mothership" at IEEE IROS
+    2026, and contributed to Kastor, a self-assembling robotic conveyor system
+    for construction-site waste removal, presented at DARS 2026.
   links:
     orcid: 0000-0001-5530-0105
-
+    scholar: https://scholar.google.com/citations?user=5XYULe0AAAAJ&hl=en&oi=ao
 - name: Mohammad Katibeh
   role: postdoc
   title: Postdoctoral Scholar
-  since: 2025
-  bio: |
-    Mohammad joined the lab as a Postdoctoral Scholar in 2025. He presented "Shape Reconstruction of Robot Swarms via Vibration-Based Contact Sensing and Wireless Communication" at IEEE IROS 2026, and contributed to Kastor, a self-assembling robotic conveyor system for construction-site waste removal, presented at DARS 2026.
+  bio: >
+    Mohammad joined the lab as a Postdoctoral Scholar in 2025. He presented the
+    abstract "Shape Reconstruction of Robot Swarms via Vibration-Based Contact
+    Sensing and Wireless Communication" at IEEE IROS 2026, and contributed to
+    Kastor, a self-assembling robotic conveyor system for construction-site
+    waste removal, presented at DARS 2026.
   links:
     orcid: 0000-0003-3742-2656
-
-# --- PhD students -------------------------------------------------------------
-
 - name: Mohammadali Rashidioun
-  also_published_as: ["Mohamadali Rashidioun", "Mohammad Ali Rashidioun", "Arman Rashidioun"]
   role: phd
   title: PhD Student
-  since: 2024
-  bio: |
-    Mohammadali joined the lab as a PhD student in 2024. He won the 2026 NJIT GSA 3-Minute Research Presentation competition and is first author of "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure" (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery networks (IROS 2026).
+  bio: >
+    Mohammadali joined the lab as a PhD student in 2024. He won the 2026 NJIT
+    GSA 3-Minute Research Presentation competition and is first author of
+    "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure"
+    (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery
+    networks (IROS 2026).
+  also_published_as:
+    - Mohamadali Rashidioun
+    - Mohammad Ali Rashidioun
+    - Arman Rashidioun
   links:
     orcid: 0009-0004-7053-3678
-
 - name: Roberto Torres
   role: phd
   title: PhD Student
-  since: 2024
-  bio: |
-    Roberto joined the lab as an undergraduate in 2022, completed his M.S. here in 2024 with a thesis on self-assembling robot tiles for disaster applications, and started his PhD in 2024. He received an ASCENDR Fellowship in 2026 and leads ChromaClimber, a light-controlled wall-climbing robot swarm presented at IEEE IROS 2026.
+  bio: >
+    Roberto joined the lab as an undergraduate in 2022, and started his PhD in
+    2024. He received an ASCENDR Fellowship in 2026 and leads ChromaClimber, a
+    light-controlled wall-climbing robot swarm presented at IEEE IROS 2026.
   links:
     orcid: 0009-0002-3258-3290
-
-# --- Highlighted undergraduate students (from Dr. Swissler's CV) -------------
-
 - name: Dasha Nabokova
   role: highlighted
-  years: 2026–present
-  highlights:
-    - NJIT Undergraduate Research and Innovation Spring Research Grant
-
 - name: Caleb Polillio
   role: highlighted
-  years: 2024–present
-  highlights:
-    - "Lead author: AeRove, a hybrid aerial-terrestrial drone for pipeline inspection (IROS 2026 workshop paper)"
-    - NJIT Undergraduate Research and Innovation Spring Research Grant
-    - Dean's Undergraduate Conference Travel Grant
-    - Third place, 2026 Dana Knox Research Showcase
-
 - name: Nidhi Sakpal
   role: highlighted
-  years: 2024–present
-  highlights:
-    - NJIT Honors Summer Research Institute 2026
-    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
-
 - name: Pranay KC
   role: highlighted
-  years: 2023–present
-  highlights:
-    - "Lead author: \"Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy Constraints\" (IISE 2026)"
-
 - name: Tatiana Mejia
   role: highlighted
-  years: 2023–present
-  highlights:
-    - PI of a winning NASA L'SPACE proposal
-    - Winner, NJIT ASME Shark Tank
-
 - name: Lindsay Burke
   role: highlighted
-  years: 2023–2026
-  highlights:
-    - "Author: \"Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent Systems using Frequency Sweeps\" (IROS 2026)"
-    - Department of Energy Computational Science Graduate Fellowship
-    - Department of Defense SMART Fellowship
-    - NJIT Undergraduate Research and Innovation Summer Research Fellowship (2025)
-    - HSRI 2024 Summer Research Fellowship
-    - Finalist, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  now: PhD student at the University of Michigan
-
 - name: Renzo Rey
   role: highlighted
-  years: "2025"
-  highlights:
-    - McNair Summer 2026 Fellowship
-
 - name: Nicholas Sahu
   role: highlighted
-  years: 2023–2025
-  highlights:
-    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
-    - Winner, NJIT Undergraduate Research and Innovation Award
-
 - name: Diya Pottangadi
   role: highlighted
-  years: 2024–2025
-  highlights:
-    - HSRI 2025 Summer Research Fellowship
-    - 1st place, Albert Dorman Honors College Interdisciplinary Research Forum
-
 - name: Luke Shen
   role: highlighted
-  years: "2024"
-  highlights:
-    - HSRI 2024 Summer Research Fellowship
-
 - name: Oscar Zamora
   role: highlighted
-  years: "2024"
-  highlights:
-    - McNair Summer 2024 Fellowship
-  now: PhD student at NJIT
-
 - name: Aaron Silberberg
   role: highlighted
-  years: "2024"
-  highlights:
-    - Independent study (Spring 2024)
-  now: Mechanical Engineer at Abramson Engineering
-
 - name: Raaid Kabir
   role: highlighted
-  years: 2023–2024
-  highlights:
-    - "Author: \"Human-in-the-Loop Swarms: A Bionic Swarm Approach to Real-World Soil Mapping\" (Advanced Intelligent Systems)"
-    - Newark College of Engineering Outstanding Senior Award
-  now: Embedded Flight Software Engineer at Blue Origin
-
 - name: Matheus Luiz Cardoso
   role: highlighted
-  years: "2023"
-  highlights:
-    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  now: R&D Engineer at Boston Scientific
-
 - name: Roberto Torres
   role: highlighted
-  years: 2022–2023
-  highlights:
-    - NJIT Undergraduate Research and Innovation Summer Fellowship
-  now: PhD student in this lab
-
 - name: Kevin Navarro
   role: highlighted
-  years: 2022–2025
-  highlights:
-    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-    - NSF GS-LSAMP Fellowship
-
 - name: Victoria Almeyda
   role: highlighted
-  years: 2022–2024
-  highlights:
-    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-    - NSF GS-LSAMP Fellowship
-  now: Laboratory Assistant at NJIT
-
 - name: Aziz Mili
   role: highlighted
-  years: "2023"
-  highlights:
-    - Foreign exchange research internship
-
 - name: Arick Iglesias
   role: highlighted
-  years: 2022–2023
-  highlights:
-    - Finalist, NJIT Undergraduate Research and Innovation Award

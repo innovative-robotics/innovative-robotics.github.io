@@ -3,7 +3,7 @@
 <section id="{{ s.id }}" class="section">
   <div class="container">
     <h2 class="section-title">{{ s.title }}</h2>
-    <div class="split">
+    <div class="split{% unless s.image %} no-image{% endunless %}">
       <div class="prose">{{ s.text | markdownify }}</div>
       {%- if s.image -%}<img class="split-image" src="{{ s.image | relative_url }}" alt="" loading="lazy">{%- endif -%}
     </div>

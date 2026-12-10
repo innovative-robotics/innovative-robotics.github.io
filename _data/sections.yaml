@@ -22,7 +22,19 @@
 - id: about
   type: about
   menu: About
-  title: Real-world robots
+  title: Swissler Innovative Robotics Lab   # used for search engines and screen readers
+  # Research thrusts shown as cards in the banner at the top of the page.
+  # Add, remove or reword freely.
+  thrusts:
+    - title: Robot self-assembly
+      icon: fa-solid fa-cubes
+      question: How can robots join their bodies to form useful structures?
+    - title: Collective robotics
+      icon: fa-solid fa-circle-nodes
+      question: How can we use the unique abilities of distributed robotic systems, especially UAVs in real-world settings?
+    - title: Cross-disciplinary robotics
+      icon: fa-solid fa-diagram-project
+      question: What synergies are there between robotics and biology, manufacturing, urban science, and other disparate fields?
   contact_button: Feel free to reach out!
   text: |
     The IRL is an academic research lab at NJIT building novel robotic systems for real-world problems. We start from the question of "so what": why build robots that form bridges out of their own bodies, or that reshape themselves to fit unexpected environments? Ultimately, we want our robots to improve people's lives around the world.
@@ -59,17 +71,6 @@
   image: images/wrench.png
   text: |
     Our focus is the full-stack development of robotic systems, from conceptualizing new robot mechanisms, to building them, to the algorithms they run.
-  # The big questions that drive the lab, shown as cards. Add, remove or reword freely.
-  questions:
-    - title: Robot self-assembly
-      icon: fa-solid fa-cubes
-      question: How can robots join their bodies to form useful structures?
-    - title: Collective robotics
-      icon: fa-solid fa-circle-nodes
-      question: How can we use the unique abilities of distributed robotic systems, especially UAVs in real-world settings?
-    - title: Cross-disciplinary robotics
-      icon: fa-solid fa-diagram-project
-      question: What synergies are there between robotics and biology, manufacturing, urban science, and other disparate fields?
   publications_intro: Below are listed the publications of our lab members.
   # The publications themselves are listed in _data/sources.yaml
 
@@ -116,7 +117,6 @@
   type: resources
   menu: Resources
   title: Lab Resources
-  image: images/tools.jpg
   text: |
     This lab's greatest assets are the people who bring robot concepts into reality. Every effort is made to ensure that students and researchers have the tools they need to make that happen.
 

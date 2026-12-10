@@ -1,4 +1,41 @@
 # DO NOT EDIT: generated weekly from OpenAlex by person-pubs/fetch.py
 # A person appears here once their ORCID is in _data/people.yaml (see UPDATING.md)
 
-{}
+0000-0002-8528-4449:
+  name: Petras Swissler
+  recent:
+  - title: 'AeRove: A Compact Bimodal Aerial-Terrestrial Drone with Rapid Bistable
+      Reconfiguration for Close-Range Pipeline Inspection'
+    link: https://doi.org/10.48550/arxiv.2609.20965
+    venue: arXiv
+    year: '2026'
+    cited_by: 0
+  - title: 'DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using
+      Recursive Branching in Information-Limited Environments'
+    link: https://doi.org/10.1109/iros61738.2026.11776237
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  - title: 'Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative
+      Multi-Agent Systems using Frequency Sweeps *'
+    link: https://doi.org/10.1109/iros61738.2026.11777209
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2026'
+    cited_by: 0
+  cited:
+  - title: 'FireAnt3D: a 3D self-climbing robot towards non-latticed robotic self-assembly'
+    link: https://doi.org/10.1109/iros45743.2020.9341116
+    venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+    year: '2020'
+    cited_by: 68
+  - title: 'FireAnt: A Modular Robot with Full-Body Continuous Docks'
+    link: https://doi.org/10.1109/icra.2018.8463146
+    venue: Proceedings - IEEE International Conference on Robotics and Automation/Proceedings
+    year: '2018'
+    cited_by: 44
+  - title: 'FireAntV3: A Modular Self-Reconfigurable Robot Toward Free-Form Self-Assembly
+      Using Attach-Anywhere Continuous Docks'
+    link: https://doi.org/10.1109/lra.2023.3290796
+    venue: IEEE Robotics and Automation Letters
+    year: '2023'
+    cited_by: 18

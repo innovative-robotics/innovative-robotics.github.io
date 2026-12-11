@@ -165,7 +165,7 @@ def main():
         text += "\n"
     for doi, title, is_preprint in added:
         print(f"  + {doi}  {title}")
-        text += f"\n- id: {doi}\n  auto: true\n" + ("  preprint: true\n" if is_preprint else "")
+        text += f"\n- id: {doi}\n  title: {json.dumps(' '.join(re.sub(r'<[^>]+>', '', str(title)).split()), ensure_ascii=False)}\n  auto: true\n" + ("  preprint: true\n" if is_preprint else "")
     open(SOURCES, "w", encoding="utf8").write(text)
     if added:
         write_notice([(d, t) for d, t, _ in added])

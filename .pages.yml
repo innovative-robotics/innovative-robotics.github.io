@@ -47,8 +47,12 @@ content:
     label: Publications (added automatically)
     type: file
     path: _data/sources.yaml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title}"
     fields:
+      - { name: title, label: Title (shown on the website), type: string }
       - { name: id, label: DOI, type: string, required: true }
       - { name: hidden, label: Hide this paper on the website, type: boolean }
       - { name: auto, label: Added automatically (leave as is), type: boolean }

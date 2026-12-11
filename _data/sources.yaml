@@ -11,6 +11,8 @@
 # result into citations.yaml; don't edit that file by hand).
 #
 #   id:          the DOI, e.g. 10.1109/LRA.2023.3290796
+#   title:       (optional) the paper's title; filled in automatically, and
+#                used as the entry's name in Pages CMS
 #   image:       (optional) a picture for the paper: a web address, or a file
 #                uploaded to images/publications, e.g. /images/publications/tower.jpg
 #   extra-links: (optional) buttons under the paper, each with
@@ -24,27 +26,32 @@
 # ---------------------------------------------------------------------------
 
 - id: 10.1109/IROS61738.2026.11777209
+  title: "Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent Systems using Frequency Sweeps"
   tags:
     - multi-agent systems
     - bio-inspired
 
 - id: 10.1109/IROS61738.2026.11776237
+  title: "DeRP: An Algorithm for Self-Assembly of Power-Delivery Networks using Recursive Branching in Information-Limited Environments"
   image: https://arxiv.org/html/2608.02904v1/figure1.png
   tags:
     - self-assembly
     - robot algorithm
 
 - id: 10.1109/ICRA57385.2026.11695927
+  title: "Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure"
   tags:
     - self-assembly
     - localization
 
 - id: 10.1002/aisy.202501218
+  title: "Human‐in‐the‐Loop Swarms: A Bionic Swarm Approach to Real‐World Soil Mapping"
   tags:
     - swarm robotics
     - human-in-the-loop
 
 - id: 10.1016/j.ohx.2026.e00833
+  title: "TinZr: A compact wireless ESP32-C3 platform for multi-modal physiological sensor integration and data acquisition"
   image: https://mediasvc.eurekalert.org/Api/v1/Multimedia/200edd48-5f7a-4cbb-ae1e-06d490015710/Rendition/low-res/Content/Public
   tags:
     - hardware
@@ -55,17 +62,20 @@
 #     - power networks
 
 - id: 10.1016/j.ohx.2024.e00619
+  title: "SyncGenie: A programmable event synchronization device for neuroscience research"
   image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f074/11743915/c6dbadc15787/ga1.jpg
   tags:
     - hardware
 
 - id: 10.1007/978-3-032-04584-3_8
+  title: "Behavioral Heterogeneity Enhances Self-assembly: Exploring Variants of the ReactiveBuild Algorithm"
   image: /images/publications/rb_var.png
   tags:
     - self-assembly
     - robot algorithm
 
 - id: 10.1109/LRA.2023.3290796
+  title: "FireAntV3: A Modular Self-Reconfigurable Robot Toward Free-Form Self-Assembly Using Attach-Anywhere Continuous Docks"
   image: /images/publications/swiss1-3290796-small.gif
   extra-links:
     - type: source
@@ -84,6 +94,7 @@
 
 
 - id: 10.1109/IROS45743.2020.9341116
+  title: "FireAnt3D: a 3D self-climbing robot towards non-latticed robotic self-assembly"
   image: /images/publications/swiss10-p8-swiss-large.gif
   extra-links:
     - type: source
@@ -106,6 +117,7 @@
 
 
 - id: 10.1109/ICRA.2018.8463146
+  title: "FireAnt: A Modular Robot with Full-Body Continuous Docks"
   image: /images/publications/1-Figure1-1.png
   extra-links:
     - type: source
@@ -124,6 +136,7 @@
     - bio-inspired
     
 - id: 10.1007/978-3-030-92790-5_28
+  title: "ReactiveBuild: Environment-Adaptive Self-Assembly of Amorphous Structures"
   image: https://www.researchgate.net/profile/Petras-Swissler/publication/357549605/figure/fig4/AS:1112174135119876@1642174385766/Tower-growth-using-F-10-B-3-J-5_W640.jpg
   extra-links:
     - type: preprint
@@ -138,17 +151,21 @@
     - bio-inspired
 
 - id: 10.17605/osf.io/vc6xw
+  title: "SPARC"
   auto: true
   preprint: true
 
 - id: 10.48550/arxiv.2606.06189
+  title: "A Swarm Approach to Public Transit Using On-demand Routing in a Slime-Mold-Inspired Framework"
   auto: true
   preprint: true
 
 - id: 10.48550/arxiv.2607.01462
+  title: "Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy Constraints"
   auto: true
   preprint: true
 
 - id: 10.48550/arxiv.2609.20965
+  title: "AeRove: A Compact Bimodal Aerial-Terrestrial Drone with Rapid Bistable Reconfiguration for Close-Range Pipeline Inspection"
   auto: true
   preprint: true

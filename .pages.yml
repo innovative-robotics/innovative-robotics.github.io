@@ -19,15 +19,12 @@ content:
         label: Group
         type: select
         options:
-          values: [pi, postdoc, phd, masters, undergrad, highschool, highlighted, alumni]
+          values: [pi, postdoc, phd, masters, undergrad, highschool, alumni]
       - { name: title, label: Title (shown under name), type: string }
       - { name: since, label: Joined in (year), type: string }
-      - { name: years, label: Years in lab (highlighted undergrads), type: string }
       - { name: photo, label: Photo (square works best), type: image }
       - { name: bio, label: Bio, type: text }
       - { name: also_published_as, label: Other spellings of name on papers, type: string, list: true }
-      - { name: highlights, label: Highlights (highlighted undergrads), type: string, list: true }
-      - { name: now, label: Where they are now (optional), type: string }
       - name: links
         label: Links
         type: object
@@ -69,6 +66,18 @@ content:
           - { name: text, label: Button text, type: string }
       - { name: tags, type: string, list: true }
 
+  - name: undergrads
+    label: Highlighted undergrads
+    type: file
+    path: _data/undergrads.yaml
+    list: true
+    fields:
+      - { name: name, label: Full name, type: string, required: true }
+      - { name: years, label: "Years in lab, e.g. 2023–2026 or 2024–present", type: string }
+      - { name: title, label: Title (optional), type: string }
+      - { name: highlights, label: Highlights (one per line), type: string, list: true }
+      - { name: now, label: Where they are now (optional), type: string }
+
   - name: sections
     label: Page sections (text and order)
     type: file
@@ -93,7 +102,7 @@ content:
         list: true
         fields:
           - { name: title, type: string }
-          - { name: icon, label: Icon (Font Awesome class), type: string }
+          - { name: icon, label: "Icon (Font Awesome class)", type: string }
           - { name: question, label: Research question, type: text }
       - name: photos
         label: Photos (Contact only)
@@ -111,7 +120,7 @@ content:
         fields:
           - { name: text, label: Button text, type: string }
           - { name: url, label: URL, type: string }
-          - { name: icon, label: Icon (Font Awesome class, optional), type: string }
+          - { name: icon, label: "Icon (Font Awesome class, optional)", type: string }
 
   - name: videos
     label: Videos

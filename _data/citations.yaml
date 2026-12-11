@@ -110,10 +110,11 @@
   publisher: Springer Proceedings in Advanced Robotics
   date: '2025-11-02'
   link: https://doi.org/hcw23n
+  image: /images/publications/rb_var.png
   tags:
   - self-assembly
   - robot algorithm
-  _cache: 9ccff656a31f86a167ef0a3bfa34a2c01b41e9d95ce883d8b5aa069a737039d4
+  _cache: 39a2520332c3f1587dbd5eacabf1884db9ce9b7907bf41f4924a331c6553cd5d
   cited_by: 2
 - id: 10.1109/LRA.2023.3290796
   title: 'FireAntV3: A Modular Self-Reconfigurable Robot Toward Free-Form Self-Assembly
@@ -124,7 +125,7 @@
   publisher: IEEE Robotics and Automation Letters
   date: '2023-08-01'
   link: https://doi.org/gsf9ns
-  image: https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/7083369/10153452/10168247/swiss1-3290796-large.gif
+  image: /images/publications/swiss1-3290796-small.gif
   extra-links:
   - type: source
     link: https://ieeexplore.ieee.org/abstract/document/10168247
@@ -139,7 +140,7 @@
   - self-assembly
   - modular robots
   - bio-inspired
-  _cache: 0e86c7cbba9a6c71eb653481aed3fc5a16f1fd512b47eb41c421ee400b23a7b0
+  _cache: 2347d4a1f58f978ea309507cde5444fe83df8f3f998e38d3d303dc98b2a4d46d
   cited_by: 18
 - id: 10.1109/IROS45743.2020.9341116
   title: 'FireAnt3D: a 3D self-climbing robot towards non-latticed robotic self-assembly'
@@ -150,7 +151,7 @@
     (IROS)
   date: '2020-10-24'
   link: https://doi.org/gqs2zn
-  image: https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/9340668/9340635/9341116/swiss1-p8-swiss-large.gif
+  image: /images/publications/swiss10-p8-swiss-large.gif
   extra-links:
   - type: source
     link: https://ieeexplore.ieee.org/abstract/document/9341116/figures
@@ -169,7 +170,7 @@
   - modular robots
   - robot mechanisms
   - bio-inspired
-  _cache: 5de321b94ef985de5dc8e97380dbee16c2fd8543135dba49c8503fa44a897c98
+  _cache: 458c1a2b8801e5e7af612f1595cce11f6ce65c2c05cdafa7bd9446cdff303fc8
   cited_by: 68
 - id: 10.1109/ICRA.2018.8463146
   title: 'FireAnt: A Modular Robot with Full-Body Continuous Docks'
@@ -179,7 +180,7 @@
   publisher: 2018 IEEE International Conference on Robotics and Automation (ICRA)
   date: '2018-05-01'
   link: https://doi.org/gqs2zm
-  image: https://ieeexplore.ieee.org/mediastore_new/IEEE/content/media/8449910/8460178/8463146/0278-fig-1-source-large.gif
+  image: /images/publications/1-Figure1-1.png
   extra-links:
   - type: source
     link: https://ieeexplore-ieee-org.libdb.njit.edu:8443/search/searchresult.jsp?searchWithin=%22Publication%20Number%22:8449910&searchWithin=%22Document%20Title%22:FireAnt:%20A%20Modular%20Robot%20with%20Full-Body%20Continuous%20Docks
@@ -195,7 +196,7 @@
   - modular robots
   - robot mechanisms
   - bio-inspired
-  _cache: 1a124817070e528b2e072532e512a96085cec9140b5974ab712fef72e58d44e5
+  _cache: 2dbf552a28d55507b4b34377ea0324088f2762ffb4ffad8cf46b2b5a942d12a9
   cited_by: 44
 - id: 10.1007/978-3-030-92790-5_28
   title: "ReactiveBuild: Environment-Adaptive Self-Assembly of\_Amorphous Structures"

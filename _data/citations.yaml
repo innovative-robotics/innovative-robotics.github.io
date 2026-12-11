@@ -220,3 +220,63 @@
   - bio-inspired
   _cache: bce64284c6949ec8ca43980927745e710e056ce74fa8c31ed3a70e9fbeb63888
   cited_by: 12
+- id: 10.17605/osf.io/vc6xw
+  title: SPARC
+  authors:
+  - ' '
+  - ' '
+  - ' '
+  publisher: OSF
+  date: '2026-01-01'
+  link: https://doi.org/hcw3bs
+  auto: true
+  preprint: true
+  _cache: a1251475705016fa953fa225144f5270cecce6fec36688ce12ba2ba4dd437b9a
+  cited_by: 0
+- id: 10.48550/arxiv.2606.06189
+  title: A Swarm Approach to Public Transit Using On-demand Routing in a Slime-Mold-Inspired
+    Framework
+  authors:
+  - Lindsay Burke
+  - Maxfield Comstock
+  - Jason Graham
+  - Ruth Malenda
+  - Simon Garnier
+  - Petras Swissler
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hctw25
+  auto: true
+  preprint: true
+  _cache: 614ac9389b91817507a5e5355d0281e49f10f5c58dc7e8ca815547026867c3e3
+  cited_by: 1
+- id: 10.48550/arxiv.2607.01462
+  title: Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
+    and Energy Constraints
+  authors:
+  - Pranay KC
+  - Amin Taghieh
+  - Maria Angel Palacios
+  - Mohammadali Rashidioun
+  - Petras Swissler
+  - SangWoo Park
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcw3bt
+  auto: true
+  preprint: true
+  _cache: 07ac6d83a480b2e73640f65d0f8d8b9fe8c0aa9f9818a528413fdf690fcee8e4
+  cited_by: 0
+- id: 10.48550/arxiv.2609.20965
+  title: 'AeRove: A Compact Bimodal Aerial-Terrestrial Drone with Rapid Bistable Reconfiguration
+    for Close-Range Pipeline Inspection'
+  authors:
+  - Caleb Polillio
+  - Petras Swissler
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcw3bv
+  auto: true
+  preprint: true
+  _cache: 929fc411ddf9dc1f37b0b86e58cabc4537598f85445371c6a2274e345c39f514
+  cited_by: 0

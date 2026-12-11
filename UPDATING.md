@@ -52,8 +52,22 @@ Every file starts with a short comment explaining its fields.
 ### Someone graduates
 Change their `role:` to `alumni`. They move to the Alumni list.
 
-### Add a publication
-Add its DOI to `_data/sources.yaml`:
+### Publications are added automatically
+Every Monday the **Auto Cite** GitHub Action looks up all of Petras's papers in
+[OpenAlex](https://openalex.org) (by the ORCID in `people.yaml`) and adds any
+new ones to `_data/sources.yaml`, marked `auto: true`. When it adds a paper it
+opens a GitHub issue assigned to Petras (GitHub emails it) with a link to the
+paper and a reminder to upload an image. Preprints are included (marked
+`preprint: true`) and hidden automatically once the published version shows up.
+Datasets and papers with no DOI are skipped. You can also run it any time from the Actions tab
+(Auto Cite, then "Run workflow").
+
+To keep a paper off the site, set `hidden: true` on its entry (in Pages CMS,
+tick **Hide this paper on the website**). Don't delete the entry, or it will be
+added back the next week.
+
+### Add a publication by hand
+For a paper OpenAlex doesn't know about, add its DOI to `_data/sources.yaml`:
 ```yaml
 - id: 10.1109/LRA.2023.3290796
 ```

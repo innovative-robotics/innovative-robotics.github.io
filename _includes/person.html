@@ -2,6 +2,7 @@
 {%- comment -%} find this person's papers in the publication list by author name {%- endcomment -%}
 {%- assign mine = "" | split: "" -%}
 {%- for c in site.data.citations -%}
+  {%- if c.hidden -%}{%- continue -%}{%- endif -%}
   {%- assign hit = false -%}
   {%- if c.authors contains p.name -%}{%- assign hit = true -%}{%- endif -%}
   {%- for alias in p.also_published_as -%}

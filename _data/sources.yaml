@@ -1,7 +1,11 @@
 # ---------------------------------------------------------------------------
 # PUBLICATIONS
 #
-# To add a paper, add a block with its DOI as the id. That's all that is
+# New papers by the PI are added here automatically every Monday from
+# OpenAlex (marked "auto: true"), and Petras gets an email asking for an image.
+# To hide a paper, add "hidden: true" to it; don't delete it (it would come back).
+#
+# To add a paper by hand, add a block with its DOI as the id. That's all that is
 # required: within a few minutes the "Auto Cite" GitHub Action looks up the
 # title, authors, journal and date and adds it to the site (it writes the
 # result into citations.yaml; don't edit that file by hand).
@@ -12,6 +16,7 @@
 #   extra-links: (optional) buttons under the paper, each with
 #                type (source / preprint / video), link and text
 #   tags:        (optional) keywords shown on the paper
+#   hidden:      (optional) true keeps the paper off the website
 #
 # A paper appears under a team member's "Publications" button when one of its
 # authors matches that person's name in people.yaml.
@@ -131,3 +136,19 @@
     - self-assembly
     - robot algorithm
     - bio-inspired
+
+- id: 10.17605/osf.io/vc6xw
+  auto: true
+  preprint: true
+
+- id: 10.48550/arxiv.2606.06189
+  auto: true
+  preprint: true
+
+- id: 10.48550/arxiv.2607.01462
+  auto: true
+  preprint: true
+
+- id: 10.48550/arxiv.2609.20965
+  auto: true
+  preprint: true

@@ -28,10 +28,11 @@
     (IROS)
   date: '2026-09-01'
   link: https://doi.org/hcw23h
+  image: https://arxiv.org/html/2608.02904v1/figure1.png
   tags:
   - self-assembly
   - robot algorithm
-  _cache: bf7c6574d1089d23262ff6529e4383e5c7c6890c2a2a59573e502d3814f843a1
+  _cache: dacca54ebd36e4800fb9a5607c8159e03121a39d8885db021b246b1a8cf129f1
   cited_by: 0
 - id: 10.1109/ICRA57385.2026.11695927
   title: Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure
@@ -78,9 +79,10 @@
   publisher: HardwareX
   date: '2026-12-01'
   link: https://doi.org/hcs9ss
+  image: https://mediasvc.eurekalert.org/Api/v1/Multimedia/200edd48-5f7a-4cbb-ae1e-06d490015710/Rendition/low-res/Content/Public
   tags:
   - hardware
-  _cache: 2c85929bd9d917932be8d96bfef99326e3992ff24080f6f786c22943a04a238b
+  _cache: 5972a5e8222d1eb91d437712bf15f69cd2dab21be31443588605bd2898a48cab
   cited_by: 1
 - id: 10.1016/j.ohx.2024.e00619
   title: 'SyncGenie: A programmable event synchronization device for neuroscience
@@ -95,9 +97,10 @@
   publisher: HardwareX
   date: '2025-03-01'
   link: https://doi.org/hb44mx
+  image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f074/11743915/c6dbadc15787/ga1.jpg
   tags:
   - hardware
-  _cache: fa33a1a472820faff4ae8352abcbed747efdfc13a8622d0337a79a9d32801f62
+  _cache: 07607816dd404faa1458fe219ecafa4f9aaee00c68817d0a06ef67f4e462b7bd
   cited_by: 4
 - id: 10.1007/978-3-032-04584-3_8
   title: "Behavioral Heterogeneity Enhances Self-assembly: Exploring Variants of\_\

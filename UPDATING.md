@@ -77,14 +77,15 @@ optionally add an `image`, `tags`, and `extra-links` (paper PDF, video, etc.);
 see the existing entries for examples. Don't edit `citations.yaml` by hand;
 it's generated.
 
-To give a paper a picture, either paste a web address or upload a file to
+To give a paper a picture, upload a file to
 [`images/publications`](images/publications) and point to it:
 ```yaml
 - id: 10.1109/LRA.2023.3290796
   image: /images/publications/tower.jpg
 ```
 In Pages CMS, open **Publications (add a DOI)**, pick the paper, and use the
-**Image** field to upload a picture. The picture shows a few minutes after
+**Image** field to upload a picture. (A picture hosted on another site goes in
+**Image web address** instead; the Image field only accepts uploaded files.) The picture shows a few minutes after
 the Auto Cite action runs.
 
 ### Each person's Publications button

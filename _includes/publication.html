@@ -1,7 +1,8 @@
 {%- assign pub = include.pub -%}
+{%- assign pub_image = pub.image | default: pub.image_url -%}
 <article class="pub">
-  {%- if pub.image -%}
-    <a class="pub-image" href="{{ pub.link }}"><img src="{{ pub.image }}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>
+  {%- if pub_image -%}
+    <a class="pub-image" href="{{ pub.link }}"><img src="{{ pub_image }}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>
   {%- endif -%}
   <div class="pub-body">
     <h3 class="pub-title"><a href="{{ pub.link }}">{{ pub.title }}</a></h3>

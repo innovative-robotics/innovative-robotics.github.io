@@ -7,19 +7,12 @@ media:
   input: images
   output: /images
 
-settings:
-  content:
-    merge: true   # keep any fields not listed here untouched
-
 content:
   - name: people
     label: People
     type: file
     path: _data/people.yaml
-    list:
-      collapsible:
-        collapsed: true
-        summary: "{name}"
+    list: true
     fields:
       - { name: name, label: Full name, type: string, required: true }
       - name: role
@@ -50,10 +43,7 @@ content:
     label: Publications (added automatically)
     type: file
     path: _data/sources.yaml
-    list:
-      collapsible:
-        collapsed: true
-        summary: "{title}"
+    list: true
     fields:
       - { name: title, label: Title (shown on the website), type: string }
       - { name: id, label: DOI, type: string, required: true }
@@ -61,10 +51,11 @@ content:
       - { name: auto, label: Added automatically (leave as is), type: boolean }
       - { name: preprint, label: Preprint (leave as is), type: boolean }
       - name: image
-        label: Image (upload a picture, or paste a web address)
+        label: Image (upload a picture)
         type: image
         options:
           path: images/publications
+      - { name: image_url, label: Image web address (only if not uploading one), type: string }
       - name: extra-links
         label: Extra links
         type: object
@@ -82,10 +73,7 @@ content:
     label: Page sections (text and order)
     type: file
     path: _data/sections.yaml
-    list:
-      collapsible:
-        collapsed: true
-        summary: "{title}"
+    list: true
     fields:
       - { name: id, label: ID (don't change), type: string }
       - { name: type, label: Layout (don't change), type: string }

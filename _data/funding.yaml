@@ -1,9 +1,10 @@
-# Sponsor logos shown in the Funding section.
-# awards: (optional) a list of award numbers shown under the logo,
-#         e.g. awards: ["CMMI-2345678"]. Never include dollar amounts.
 - name: National Science Foundation
-  logo: images/logo_nsf.png
+  logo: /images/logo_nsf.png
   link: https://www.nsf.gov/
+  awards:
+    - "2637924"
+    - "2452560"
+    - "2344289"
 - name: New Jersey Institute of Technology
-  logo: images/logo_njit.png
+  logo: /images/logo_njit.png
   link: https://njit.edu

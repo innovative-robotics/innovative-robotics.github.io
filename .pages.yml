@@ -16,7 +16,10 @@ content:
     label: People
     type: file
     path: _data/people.yaml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{name}"
     fields:
       - { name: name, label: Full name, type: string, required: true }
       - name: role
@@ -79,13 +82,40 @@ content:
     label: Page sections (text and order)
     type: file
     path: _data/sections.yaml
-    list: true
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{title}"
     fields:
       - { name: id, label: ID (don't change), type: string }
+      - { name: type, label: Layout (don't change), type: string }
       - { name: menu, label: Menu label (blank = not in menu), type: string }
       - { name: hidden, label: Hide this section, type: boolean }
       - { name: title, label: Heading, type: string }
       - { name: text, label: Text, type: text }
+      - { name: publications_intro, label: Line above the publications (Research only), type: text }
+      - { name: image, label: Side image, type: image }
+      - { name: photo, label: Photo (About only), type: image }
+      - { name: photo_title, label: Photo heading (About only), type: string }
+      - { name: photo_caption, label: Photo caption (About only), type: text }
+      - { name: contact_button, label: Contact button text (About only), type: string }
+      - name: thrusts
+        label: Research thrusts in the top banner (About only)
+        type: object
+        list: true
+        fields:
+          - { name: title, type: string }
+          - { name: icon, label: Icon (Font Awesome class), type: string }
+          - { name: question, label: Research question, type: text }
+      - name: photos
+        label: Photos (Contact only)
+        type: object
+        list: true
+        fields:
+          - { name: image, type: image }
+          - { name: caption, type: string }
+      - { name: map_link, label: Google Maps link (Contact only), type: string }
+      - { name: address, label: Mailing address (Contact only), type: text }
       - name: buttons
         label: Buttons (for an email button, start the URL with mailto:)
         type: object
@@ -113,6 +143,7 @@ content:
       - { name: title, type: string, required: true }
       - { name: link, label: URL, type: string }
       - { name: source, type: string }
+      - { name: category, label: Category (optional), type: string }
       - { name: date, type: date }
 
   - name: resources

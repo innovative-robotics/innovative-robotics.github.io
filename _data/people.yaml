@@ -12,7 +12,7 @@
 #           highlighted (this decides which group they appear in; groups are
 #           named in _data/roles.yaml)
 #   title:  the short line under their name
-#   since:  (optional) the year they joined the lab in this role, shown
+#   since:  (optional) the year they joined the lab in this role, in quotes, shown
 #           under their title, e.g. "PhD Student · since 2024"
 #   photo:  path to their picture in the images/members folder. Square photos
 #           look best. Leave out to show their initials.
@@ -45,7 +45,7 @@
 - name: Myungjin Jung
   role: postdoc
   title: Postdoctoral Scholar
-  since: 2024
+  since: "2024"
   bio: Myungjin joined the lab as a Postdoctoral Scholar in 2024 after receiving his PhD from Ohio State
     University. He presented the abstract, "Energy-Aware Teaming by an Agile Explorer and a Solar-Powered
     Mothership" at IEEE IROS 2026, and contributed to Kastor, a self-assembling robotic conveyor system
@@ -56,7 +56,7 @@
 - name: Mohammad Katibeh
   role: postdoc
   title: Postdoctoral Scholar
-  since: 2025
+  since: "2025"
   bio: Mohammad joined the lab as a Postdoctoral Scholar in 2025. He presented the abstract "Shape Reconstruction
     of Robot Swarms via Vibration-Based Contact Sensing and Wireless Communication" at IEEE IROS 2026,
     and contributed to Kastor, a self-assembling robotic conveyor system for construction-site waste removal,
@@ -70,7 +70,7 @@
   - Arman Rashidioun
   role: phd
   title: PhD Student
-  since: 2024
+  since: "2024"
   bio: Mohammadali joined the lab as a PhD student in 2024. He won the 2026 NJIT GSA 3-Minute Research
     Presentation competition and is first author of "Contact-Driven Localization in a Freeform Robotic
     Self-Assembled Structure" (ICRA 2026) and "DeRP", an algorithm for self-assembling power-delivery
@@ -80,7 +80,7 @@
 - name: Roberto Torres
   role: phd
   title: PhD Student
-  since: 2024
+  since: "2024"
   bio: Roberto joined the lab as an undergraduate in 2022, and started his PhD in 2024. He received an
     ASCENDR Fellowship in 2026 and leads ChromaClimber, a light-controlled wall-climbing robot swarm presented
     at IEEE IROS 2026.

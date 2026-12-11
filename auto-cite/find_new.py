@@ -27,7 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE = os.path.join(ROOT, "_data", "people.yaml")
 SOURCES = os.path.join(ROOT, "_data", "sources.yaml")
 CITATIONS = os.path.join(ROOT, "_data", "citations.yaml")
-PAPER_TYPES = "article|book-chapter|review|letter|book"
+PAPER_TYPES = "article|conference-paper|book-chapter|review|letter|book"
 SKIP_DOI_PREFIXES = ("10.48550/",)  # arXiv preprints
 
 

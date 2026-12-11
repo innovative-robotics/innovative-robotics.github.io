@@ -1,4 +1,14 @@
 - title: >-
+    A Swarm Approach to Public Transit Using On-demand Routing in a
+    Slime-Mold-Inspired Framework
+  id: 10.48550/arxiv.2606.06189
+  hidden: false
+  auto: true
+  preprint: true
+  image: /images/publications/Screenshot 2026-12-10 225822.png
+  tags:
+    - DARS 2026
+- title: >-
     Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative
     Multi-Agent Systems using Frequency Sweeps
   id: 10.1109/IROS61738.2026.11777209
@@ -25,14 +35,27 @@
   hidden: false
   auto: false
   preprint: false
+  image: /images/publications/rashi1-p8-rashi-small.gif
   tags:
     - self-assembly
     - localization
+- title: >-
+    Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
+    and Energy Constraints
+  id: 10.21872/2026IISE_15835
+  hidden: false
+  auto: true
+  preprint: true
+  image: /images/publications/pranay_reconfig.png
+  tags:
+    - energy networks
+    - swarms
 - title: "Human‐in‐the‐Loop Swarms: A Bionic Swarm Approach to Real‐World Soil Mapping"
   id: 10.1002/aisy.202501218
   hidden: false
   auto: false
   preprint: false
+  image: /images/publications/aisy70454-fig-0001-m.jpg
   tags:
     - swarm robotics
     - human-in-the-loop
@@ -155,21 +178,7 @@
     - bio-inspired
 - title: SPARC
   id: 10.17605/osf.io/vc6xw
-  hidden: false
-  auto: true
-  preprint: true
-- title: >-
-    A Swarm Approach to Public Transit Using On-demand Routing in a
-    Slime-Mold-Inspired Framework
-  id: 10.48550/arxiv.2606.06189
-  hidden: false
-  auto: true
-  preprint: true
-- title: >-
-    Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
-    and Energy Constraints
-  id: 10.48550/arxiv.2607.01462
-  hidden: false
+  hidden: true
   auto: true
   preprint: true
 - title: >-
@@ -179,3 +188,6 @@
   hidden: false
   auto: true
   preprint: true
+  image: /images/publications/aerove.png
+  tags:
+    - Preprint

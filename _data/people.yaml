@@ -8,8 +8,8 @@
 #           up under their "Publications" button.
 #   also_published_as: (optional) other spellings of their name used on
 #           papers, e.g. ["P. Swissler"].
-#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool,
-#           highlighted (this decides which group they appear in; groups are
+#   role:   one of: pi, postdoc, phd, masters, undergrad, highschool
+#           (this decides which group they appear in; groups are
 #           named in _data/roles.yaml)
 #   title:  the short line under their name
 #   since:  (optional) the year they joined the lab in this role, in quotes, shown
@@ -23,10 +23,7 @@
 #           person's Publications button with their newest and most cited
 #           papers, refreshed weekly from OpenAlex.
 #
-# Highlighted Undergraduate Students (role: highlighted) use:
-#   years:  e.g. "2023–2026", or "2024–present" for current students
-#   highlights: a list of accomplishments, one per line
-#   now:    (optional) where they went after graduating
+# Highlighted undergraduate students are in _data/undergrads.yaml.
 # ---------------------------------------------------------------------------
 
 - name: Petras Swissler
@@ -86,124 +83,3 @@
     at IEEE IROS 2026.
   links:
     orcid: 0009-0002-3258-3290
-- name: Dasha Nabokova
-  role: highlighted
-  years: 2026–present
-  highlights:
-  - NJIT Undergraduate Research and Innovation Spring Research Grant
-- name: Caleb Polillio
-  role: highlighted
-  years: 2024–present
-  highlights:
-  - 'Lead author: AeRove, a hybrid aerial-terrestrial drone for pipeline inspection (IROS 2026 workshop
-    paper)'
-  - NJIT Undergraduate Research and Innovation Spring Research Grant
-  - Dean's Undergraduate Conference Travel Grant
-  - Third place, 2026 Dana Knox Research Showcase
-- name: Nidhi Sakpal
-  role: highlighted
-  years: 2024–present
-  highlights:
-  - NJIT Honors Summer Research Institute 2026
-  - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
-- name: Pranay KC
-  role: highlighted
-  years: 2023–present
-  highlights:
-  - 'Lead author: "Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy
-    Constraints" (IISE 2026)'
-- name: Tatiana Mejia
-  role: highlighted
-  years: 2023–present
-  highlights:
-  - PI of a winning NASA L'SPACE proposal
-  - Winner, NJIT ASME Shark Tank
-- name: Lindsay Burke
-  role: highlighted
-  years: 2023–2026
-  highlights:
-  - 'Author: "Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent
-    Systems using Frequency Sweeps" (IROS 2026)'
-  - Department of Energy Computational Science Graduate Fellowship
-  - Department of Defense SMART Fellowship
-  - NJIT Undergraduate Research and Innovation Summer Research Fellowship (2025)
-  - HSRI 2024 Summer Research Fellowship
-  - Finalist, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  now: PhD student at the University of Michigan
-- name: Renzo Rey
-  role: highlighted
-  years: '2025'
-  highlights:
-  - McNair Summer 2026 Fellowship
-- name: Nicholas Sahu
-  role: highlighted
-  years: 2023–2025
-  highlights:
-  - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
-  - Winner, NJIT Undergraduate Research and Innovation Award
-- name: Diya Pottangadi
-  role: highlighted
-  years: 2024–2025
-  highlights:
-  - HSRI 2025 Summer Research Fellowship
-  - 1st place, Albert Dorman Honors College Interdisciplinary Research Forum
-- name: Luke Shen
-  role: highlighted
-  years: '2024'
-  highlights:
-  - HSRI 2024 Summer Research Fellowship
-- name: Oscar Zamora
-  role: highlighted
-  years: '2024'
-  highlights:
-  - McNair Summer 2024 Fellowship
-  now: PhD student at NJIT
-- name: Aaron Silberberg
-  role: highlighted
-  years: '2024'
-  highlights:
-  - Independent study (Spring 2024)
-  now: Mechanical Engineer at Abramson Engineering
-- name: Raaid Kabir
-  role: highlighted
-  years: 2023–2024
-  highlights:
-  - 'Author: "Human-in-the-Loop Swarms: A Bionic Swarm Approach to Real-World Soil Mapping" (Advanced
-    Intelligent Systems)'
-  - Newark College of Engineering Outstanding Senior Award
-  now: Embedded Flight Software Engineer at Blue Origin
-- name: Matheus Luiz Cardoso
-  role: highlighted
-  years: '2023'
-  highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  now: R&D Engineer at Boston Scientific
-- name: Roberto Torres
-  role: highlighted
-  years: 2022–2023
-  highlights:
-  - NJIT Undergraduate Research and Innovation Summer Fellowship
-  now: PhD student in this lab
-- name: Kevin Navarro
-  role: highlighted
-  years: 2022–2025
-  highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  - NSF GS-LSAMP Fellowship
-- name: Victoria Almeyda
-  role: highlighted
-  years: 2022–2024
-  highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  - NSF GS-LSAMP Fellowship
-  now: Laboratory Assistant at NJIT
-- name: Aziz Mili
-  role: highlighted
-  years: '2023'
-  highlights:
-  - Foreign exchange research internship
-- name: Arick Iglesias
-  role: highlighted
-  years: 2022–2023
-  highlights:
-  - Finalist, NJIT Undergraduate Research and Innovation Award

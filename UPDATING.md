@@ -52,6 +52,12 @@ Every file starts with a short comment explaining its fields.
 ### Someone graduates
 Change their `role:` to `alumni`. They move to the Alumni list.
 
+### Highlighted undergrads
+Undergraduates are listed in `_data/undergrads.yaml` (Pages CMS: **Highlighted
+undergrads**), separately from the photo cards in `people.yaml`. Each has a
+`name`, `years` (e.g. "2023–2026"), a list of `highlights`, and optionally
+`now` (where they went next).
+
 ### Publications are added automatically
 Every Monday the **Auto Cite** GitHub Action looks up all of Petras's papers in
 [OpenAlex](https://openalex.org) (by the ORCID in `people.yaml`) and adds any

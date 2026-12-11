@@ -14,4 +14,4 @@
   heading: High School Researchers
 - id: highlighted
   heading: Highlighted Undergrads
-  compact: true   # shown as a grid of accomplishment cards instead of photo cards
+  compact: true   # cards listed in _data/undergrads.yaml, not people.yaml

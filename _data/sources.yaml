@@ -24,6 +24,7 @@
     - bio-inspired
 
 - id: 10.1109/IROS61738.2026.11776237
+  image: https://arxiv.org/html/2608.02904v1/figure1.png
   tags:
     - self-assembly
     - robot algorithm
@@ -39,6 +40,7 @@
     - human-in-the-loop
 
 - id: 10.1016/j.ohx.2026.e00833
+  image: https://mediasvc.eurekalert.org/Api/v1/Multimedia/200edd48-5f7a-4cbb-ae1e-06d490015710/Rendition/low-res/Content/Public
   tags:
     - hardware
 
@@ -48,6 +50,7 @@
 #     - power networks
 
 - id: 10.1016/j.ohx.2024.e00619
+  image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f074/11743915/c6dbadc15787/ga1.jpg
   tags:
     - hardware
 

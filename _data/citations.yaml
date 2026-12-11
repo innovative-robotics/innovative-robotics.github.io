@@ -28,11 +28,11 @@
     (IROS)
   date: '2026-09-01'
   link: https://doi.org/hcw23h
-  image: https://arxiv.org/html/2608.02904v1/figure1.png
+  image_url: https://arxiv.org/html/2608.02904v1/figure1.png
   tags:
   - self-assembly
   - robot algorithm
-  _cache: 32de656e2e6a17ee4ebadb4861fd129ceb853dfc82b808a4b364445e4e130aae
+  _cache: 7070f4c20db90e288965a6df96a36b6ae91c93069381e2ab253a45f09e437e99
   cited_by: 0
 - id: 10.1109/ICRA57385.2026.11695927
   title: Contact-Driven Localization in a Freeform Robotic Self-Assembled Structure
@@ -79,10 +79,10 @@
   publisher: HardwareX
   date: '2026-12-01'
   link: https://doi.org/hcs9ss
-  image: https://mediasvc.eurekalert.org/Api/v1/Multimedia/200edd48-5f7a-4cbb-ae1e-06d490015710/Rendition/low-res/Content/Public
+  image_url: https://mediasvc.eurekalert.org/Api/v1/Multimedia/200edd48-5f7a-4cbb-ae1e-06d490015710/Rendition/low-res/Content/Public
   tags:
   - hardware
-  _cache: cce95c6533267c0ed2262b0681588c9a05190fbfc6fcf67dfd8c611d9a8e9776
+  _cache: 823bf3bb0572a24dbaa075edba8424fec0718738ad36d111fa818c52a6cfbbb0
   cited_by: 1
 - id: 10.1016/j.ohx.2024.e00619
   title: 'SyncGenie: A programmable event synchronization device for neuroscience
@@ -97,10 +97,10 @@
   publisher: HardwareX
   date: '2025-03-01'
   link: https://doi.org/hb44mx
-  image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f074/11743915/c6dbadc15787/ga1.jpg
+  image_url: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f074/11743915/c6dbadc15787/ga1.jpg
   tags:
   - hardware
-  _cache: 9ecdddc0042ab97e4d62bcd823652f2d0fbe9667ea4fc7e10ce70faf0b2f7006
+  _cache: c884cb2777fbc49e21aefffd8fe8e6176d1a4478bbb1b15e6a82076ec36a6cec
   cited_by: 4
 - id: 10.1007/978-3-032-04584-3_8
   title: 'Behavioral Heterogeneity Enhances Self-assembly: Exploring Variants of the
@@ -206,7 +206,7 @@
   publisher: Springer Proceedings in Advanced Robotics
   date: '2022-01-01'
   link: https://doi.org/gqs78j
-  image: https://www.researchgate.net/profile/Petras-Swissler/publication/357549605/figure/fig4/AS:1112174135119876@1642174385766/Tower-growth-using-F-10-B-3-J-5_W640.jpg
+  image_url: https://www.researchgate.net/profile/Petras-Swissler/publication/357549605/figure/fig4/AS:1112174135119876@1642174385766/Tower-growth-using-F-10-B-3-J-5_W640.jpg
   extra-links:
   - type: preprint
     link: https://robotics.northwestern.edu/documents/publications/2021dars_pswissler.pdf
@@ -218,7 +218,7 @@
   - self-assembly
   - robot algorithm
   - bio-inspired
-  _cache: 8073ac2a9d34ff8c26a500aa6642f2d4ebaa91d89a84bce32d8035aa1ce163e2
+  _cache: 52f4a715b544ee66121df5624fd199e857b99af28ff1542dc129806cc59315ad
   cited_by: 12
 - id: 10.17605/osf.io/vc6xw
   title: SPARC

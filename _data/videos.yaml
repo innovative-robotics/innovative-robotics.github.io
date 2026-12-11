@@ -1,20 +1,16 @@
-# YouTube videos shown under "Examples of what we work on".
-# youtube: the code at the end of the video's address,
-#          e.g. https://www.youtube.com/watch?v=Z1dp0QNc9C0  ->  Z1dp0QNc9C0
-# title:   a short description (used for accessibility and as a caption)
-- youtube: Z1dp0QNc9C0
-  title: Lab video 1
-- youtube: Ln4GuFyTY0k
-  title: Lab video 2
-- youtube: 6MtVj5FafSU
+- youtube: 1nALUV8wXwU
+  title: Autonomous Network Self-Assembly with Local Information
+- youtube: tsM5GNzzyqY
+  title: " Acoustic Ellipses"
+- youtube: eyzX-LWkox8
+  title: Contact Driven Localization
+- youtube: ME3QMOcsj_g
   title: "FireAntV3: modular self-reconfigurable robot for free-form self-assembly"
-- youtube: GKR5wpANZkU
-  title: "FireAnt3D: a 3D self-climbing robot"
 - youtube: J-hUORZm1nE
   title: "FireAnt3D: climbing demonstration"
 - youtube: zhM36h7zM1A
   title: "FireAnt: a modular robot with full-body continuous docks"
 - youtube: kOQ2upp8Y2g
   title: "ReactiveBuild: environment-adaptive self-assembly"
-- youtube: O9oHHlVtNs8
-  title: "Talk: Challenges of Achieving Biological-Scale Self-Assembly in Robotics"
+- youtube: Ln4GuFyTY0k
+  title: ReactiveBuild Constructions

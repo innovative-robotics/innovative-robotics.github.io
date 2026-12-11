@@ -1,7 +1,7 @@
 """Add the PI's new papers to _data/sources.yaml automatically, from OpenAlex.
 
-Runs before auto-cite.py. It looks up every work linked to the PI's ORCID
-(the person with role "pi" in _data/people.yaml) in OpenAlex
+Runs before auto-cite.py. It looks up every work by the PI (the person with role "pi" in
+_data/people.yaml, found by their ORCID and exact name) in OpenAlex
 (https://openalex.org, a free open index of research papers) and appends any
 paper whose DOI isn't in sources.yaml yet, marked "auto: true".
 
@@ -27,7 +27,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE = os.path.join(ROOT, "_data", "people.yaml")
 SOURCES = os.path.join(ROOT, "_data", "sources.yaml")
 CITATIONS = os.path.join(ROOT, "_data", "citations.yaml")
-ENDPOINT = "https://api.openalex.org/works"
 PAPER_TYPES = "article|book-chapter|review|letter|book"
 SKIP_DOI_PREFIXES = ("10.48550/",)  # arXiv preprints
 
@@ -52,22 +51,43 @@ def pi_orcid():
     return None, None
 
 
-def fetch_all(orcid):
-    works, cursor = [], "*"
+def get(path, params):
     key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    if key:
+        params = dict(params, api_key=key)
+    url = f"https://api.openalex.org/{path}?" + urlencode(params, quote_via=quote, safe=":/,|*")
+    request = Request(url, headers={"User-Agent": "lab-website-auto-cite"})
+    with urlopen(request, timeout=60) as response:
+        return json.loads(response.read())
+
+
+def author_ids(orcid, name):
+    """OpenAlex author profiles for the PI: the one tied to their ORCID, plus
+    any profile with exactly their name (OpenAlex sometimes splits one person
+    into several profiles, and many papers aren't linked to the ORCID)."""
+    ids = set()
+    for author in get("authors", {"filter": f"orcid:https://orcid.org/{orcid}", "per_page": 25}).get("results", []):
+        ids.add(author["id"].rsplit("/", 1)[-1])
+    if name:
+        for author in get("authors", {"search": name, "per_page": 25}).get("results", []):
+            if norm_title(author.get("display_name")) == norm_title(name):
+                ids.add(author["id"].rsplit("/", 1)[-1])
+    return sorted(ids)
+
+
+def fetch_all(orcid, name=None):
+    ids = author_ids(orcid, name)
+    print(f"OpenAlex author profiles: {', '.join(ids) or 'none'}")
+    if not ids:
+        return []
+    works, cursor = [], "*"
     while cursor:
-        params = {
-            "filter": f"author.orcid:https://orcid.org/{orcid},type:{PAPER_TYPES},has_doi:true,is_paratext:false",
+        page = get("works", {
+            "filter": f"author.id:{'|'.join(ids)},type:{PAPER_TYPES},has_doi:true,is_paratext:false",
             "select": "doi,display_name,type,publication_date",
             "per_page": 100,
             "cursor": cursor,
-        }
-        if key:
-            params["api_key"] = key
-        url = ENDPOINT + "?" + urlencode(params, quote_via=quote, safe=":/,|*")
-        request = Request(url, headers={"User-Agent": "lab-website-auto-cite"})
-        with urlopen(request, timeout=60) as response:
-            page = json.loads(response.read())
+        })
         works += page.get("results", [])
         cursor = (page.get("meta") or {}).get("next_cursor")
         if not page.get("results"):
@@ -81,7 +101,7 @@ def main():
         print("No ORCID for the PI in people.yaml; skipping")
         return 0
     try:
-        works = fetch_all(orcid)
+        works = fetch_all(orcid, name)
     except Exception as error:
         print(f"OpenAlex lookup failed ({error}); sources.yaml unchanged")
         return 0

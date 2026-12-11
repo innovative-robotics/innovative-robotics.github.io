@@ -1,7 +1,8 @@
 name: Auto Cite
 
-# Rebuilds _data/citations.yaml (the publication list) from _data/sources.yaml.
-# Runs when sources.yaml changes, every Monday (to refresh citation counts),
+# Adds the PI's new papers from OpenAlex to _data/sources.yaml, then rebuilds
+# _data/citations.yaml (the publication list) from _data/sources.yaml.
+# Runs when sources.yaml changes, every Monday (new papers and citation counts),
 # and on demand from the Actions tab ("Run workflow").
 
 on:
@@ -23,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update_research:
@@ -39,6 +41,11 @@ jobs:
           python-version: "3.12"
       - name: Install packages
         run: python -m pip install --upgrade --requirement ./auto-cite/requirements.txt
+      - name: Add new papers from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          NEW_PAPERS_FILE: ${{ runner.temp }}/new_papers.md
+        run: python ./auto-cite/find_new.py
       - name: Build updated citations
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
@@ -46,5 +53,17 @@ jobs:
       - name: Commit updated citations
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          file_pattern: "_data/citations.yaml"
+          file_pattern: "_data/citations.yaml _data/sources.yaml"
           commit_message: "Generate citations"
+      - name: Email Petras about new papers (as a GitHub issue)
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEW_PAPERS_FILE: ${{ runner.temp }}/new_papers.md
+        run: |
+          if [ -s "$NEW_PAPERS_FILE" ]; then
+            gh issue create --repo "${{ github.repository }}" \
+              --title "New paper added to the website: please upload an image" \
+              --body-file "$NEW_PAPERS_FILE" \
+              --assignee innovative-robotics
+          fi

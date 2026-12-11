@@ -1,5 +1,5 @@
 {%- assign s = include.section -%}
-{%- assign pubs = site.data.citations | sort: "date" | reverse -%}
+{%- assign pubs = site.data.citations | where_exp: "p", "p.hidden != true" | sort: "date" | reverse -%}
 <section id="{{ s.id }}" class="section">
   <div class="container">
     <h2 class="section-title">{{ s.title }}</h2>

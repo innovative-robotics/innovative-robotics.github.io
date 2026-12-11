@@ -44,12 +44,14 @@ content:
           - { name: website, label: Website URL, type: string }
 
   - name: publications
-    label: Publications (add a DOI)
+    label: Publications (added automatically)
     type: file
     path: _data/sources.yaml
     list: true
     fields:
       - { name: id, label: DOI, type: string, required: true }
+      - { name: hidden, label: Hide this paper on the website, type: boolean }
+      - { name: auto, label: Added automatically (leave as is), type: boolean }
       - name: image
         label: Image (upload a picture, or paste a web address)
         type: image

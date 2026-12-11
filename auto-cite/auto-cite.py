@@ -101,7 +101,8 @@ for index, source in enumerate(sources):
         except Exception as e:
             log(e, 3, "red")
             # if manually-entered source, throw error on cite failure
-            if source.get("_plugin") == "sources":
+            # (papers added automatically from OpenAlex are just skipped)
+            if source.get("_plugin") == "sources" and not source.get("auto"):
                 will_exit = True
             continue
     else:

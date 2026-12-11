@@ -7,7 +7,7 @@
     <h3 class="pub-title"><a href="{{ pub.link }}">{{ pub.title }}</a></h3>
     <p class="pub-authors">{{ pub.authors | join: ", " }}</p>
     <p class="pub-meta">
-      <span>{{ pub.publisher }}</span>
+      {%- if pub.preprint -%}<span class="tag">Preprint</span> {% endif -%}<span>{{ pub.publisher }}</span>
       {%- if pub.date -%}<span> &middot; {{ pub.date | date: "%Y" }}</span>{%- endif -%}
       {%- if pub.cited_by and pub.cited_by > 0 -%}<span class="pub-cites"> &middot; <i class="fa-solid fa-quote-right"></i> cited {{ pub.cited_by }} times</span>{%- endif -%}
     </p>

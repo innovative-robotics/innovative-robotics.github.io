@@ -57,8 +57,9 @@ Every Monday the **Auto Cite** GitHub Action looks up all of Petras's papers in
 [OpenAlex](https://openalex.org) (by the ORCID in `people.yaml`) and adds any
 new ones to `_data/sources.yaml`, marked `auto: true`. When it adds a paper it
 opens a GitHub issue assigned to Petras (GitHub emails it) with a link to the
-paper and a reminder to upload an image. Preprints, datasets and papers with
-no DOI are skipped. You can also run it any time from the Actions tab
+paper and a reminder to upload an image. Preprints are included (marked
+`preprint: true`) and hidden automatically once the published version shows up.
+Datasets and papers with no DOI are skipped. You can also run it any time from the Actions tab
 (Auto Cite, then "Run workflow").
 
 To keep a paper off the site, set `hidden: true` on its entry (in Pages CMS,

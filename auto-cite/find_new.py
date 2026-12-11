@@ -9,11 +9,14 @@ Nothing is ever removed or changed. To keep a paper off the website, set
 "hidden: true" on its entry (or untick it in Pages CMS) instead of deleting
 it; a deleted entry would just be added back next week.
 
-Skipped: preprints (e.g. arXiv), datasets and other non-papers, works with no
-DOI, and works whose title matches one already listed (e.g. the same paper
-under a second DOI). If OpenAlex can't be reached, nothing changes.
+Preprints (arXiv, SSRN, OSF) are included and marked "preprint: true", unless
+the published version is already listed; when a published version appears
+later, its preprint gets "hidden: true". Skipped: datasets and other
+non-papers, works with no DOI, and works whose title matches one already
+listed. If OpenAlex can't be reached, nothing changes.
 """
 
+import difflib
 import json
 import os
 import re
@@ -27,8 +30,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE = os.path.join(ROOT, "_data", "people.yaml")
 SOURCES = os.path.join(ROOT, "_data", "sources.yaml")
 CITATIONS = os.path.join(ROOT, "_data", "citations.yaml")
-PAPER_TYPES = "article|conference-paper|book-chapter|review|letter|book"
-SKIP_DOI_PREFIXES = ("10.48550/",)  # arXiv preprints
+PAPER_TYPES = "article|conference-paper|book-chapter|review|letter|book|preprint"
 
 
 def norm_doi(value):
@@ -39,6 +41,20 @@ def norm_doi(value):
 
 def norm_title(value):
     return re.sub(r"\W+", "", str(value or "").lower())
+
+
+def same_paper(a, b, preprint=False):
+    """Rough title match: the same title, nearly the same title, or (for a
+    preprint) the same short name before the colon, e.g. "TinZr: ...". """
+    na, nb = norm_title(a), norm_title(b)
+    if not na or not nb:
+        return False
+    if na == nb or difflib.SequenceMatcher(None, na, nb).ratio() >= 0.85:
+        return True
+    if preprint and ":" in a and ":" in b:
+        pa, pb = norm_title(a.split(":")[0]), norm_title(b.split(":")[0])
+        return len(pa) >= 4 and pa == pb
+    return False
 
 
 def pi_orcid():
@@ -115,29 +131,44 @@ def main():
         citations = yaml.safe_load(open(CITATIONS, encoding="utf8")) or []
     except FileNotFoundError:
         citations = []
-    known_titles = {norm_title(c.get("title")) for c in citations}
+    listed = [(norm_doi(c.get("id")), c.get("title") or "") for c in citations]
+    preprint_ids = {norm_doi(x.get("id")) for x in sources if x.get("preprint") and not x.get("hidden")}
 
-    added = []
-    for work in sorted(works, key=lambda w: w.get("publication_date") or ""):
+    added, hide = [], []
+    # published papers first, so a preprint of one is recognised as a duplicate
+    order = sorted(works, key=lambda w: (w.get("type") == "preprint", w.get("publication_date") or ""))
+    for work in order:
         doi = norm_doi(work.get("doi"))
-        title = norm_title(work.get("display_name"))
-        if not doi or doi.startswith(SKIP_DOI_PREFIXES) or doi in known_dois:
+        title = work.get("display_name") or ""
+        is_preprint = work.get("type") == "preprint"
+        if not doi or doi in known_dois:
             continue
-        if title and title in known_titles:
+        matches = [d for d, t in listed if same_paper(title, t, preprint=is_preprint)]
+        if is_preprint and matches:
+            continue
+        # a newly published paper replaces its preprint: hide the preprint
+        hide += [d for d in matches if d in preprint_ids]
+        if matches and not any(d in preprint_ids for d in matches):
             continue
         known_dois.add(doi)
-        known_titles.add(title)
-        added.append((doi, work.get("display_name")))
+        listed.append((doi, title))
+        added.append((doi, title, is_preprint))
 
-    print(f"{name}: {len(works)} works in OpenAlex, {len(added)} new")
+    print(f"{name}: {len(works)} works in OpenAlex, {len(added)} new, {len(hide)} preprints replaced")
+    if not added and not hide:
+        return 0
+    for doi in hide:
+        print(f"  hiding preprint {doi} (published version found)")
+        text = re.sub(rf"(\n- id: {re.escape(doi)}\n(?:  .*\n)*?)(  preprint: true\n)",
+                      lambda m: m.group(1) + m.group(2) + "  hidden: true\n", text, flags=re.I)
+    if not text.endswith("\n"):
+        text += "\n"
+    for doi, title, is_preprint in added:
+        print(f"  + {doi}  {title}")
+        text += f"\n- id: {doi}\n  auto: true\n" + ("  preprint: true\n" if is_preprint else "")
+    open(SOURCES, "w", encoding="utf8").write(text)
     if added:
-        if not text.endswith("\n"):
-            text += "\n"
-        for doi, title in added:
-            print(f"  + {doi}  {title}")
-            text += f"\n- id: {doi}\n  auto: true\n"
-        open(SOURCES, "w", encoding="utf8").write(text)
-        write_notice(added)
+        write_notice([(d, t) for d, t, _ in added])
     return 0
 
 

@@ -25,9 +25,13 @@ content:
         options:
           values: [pi, postdoc, phd, masters, undergrad, highschool, highlighted, alumni]
       - { name: title, label: Title (shown under name), type: string }
+      - { name: since, label: Joined in (year), type: string }
+      - { name: years, label: Years in lab (highlighted undergrads), type: string }
       - { name: photo, label: Photo (square works best), type: image }
       - { name: bio, label: Bio, type: text }
       - { name: also_published_as, label: Other spellings of name on papers, type: string, list: true }
+      - { name: highlights, label: Highlights (highlighted undergrads), type: string, list: true }
+      - { name: now, label: Where they are now (optional), type: string }
       - name: links
         label: Links
         type: object

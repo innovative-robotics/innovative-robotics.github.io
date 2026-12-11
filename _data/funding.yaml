@@ -8,3 +8,8 @@
 - name: New Jersey Institute of Technology
   logo: /images/logo_njit.png
   link: https://njit.edu
+  awards:
+    - CERT 2026
+    - GHRI 2025
+    - CERT 2024
+    - Seed 2024

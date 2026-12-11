@@ -1,6 +1,27 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY FROM SOURCES.YAML (AND ELSEWHERE)
 # To add a publication, edit _data/sources.yaml (see UPDATING.md)
 
+- id: 10.48550/arxiv.2606.06189
+  title: A Swarm Approach to Public Transit Using On-demand Routing in a Slime-Mold-Inspired
+    Framework
+  authors:
+  - Lindsay Burke
+  - Maxfield Comstock
+  - Jason Graham
+  - Ruth Malenda
+  - Simon Garnier
+  - Petras Swissler
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hctw25
+  hidden: false
+  auto: true
+  preprint: true
+  image: /images/publications/Screenshot 2026-12-10 225822.png
+  tags:
+  - DARS 2026
+  _cache: 3670dc5dcfd2d9a6c792bd0524e8250d306dd2a471957f1f7d63a5cb7921ae7e
+  cited_by: 1
 - id: 10.1109/IROS61738.2026.11777209
   title: 'Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative
     Multi-Agent Systems using Frequency Sweeps'
@@ -53,10 +74,11 @@
   hidden: false
   auto: false
   preprint: false
+  image: /images/publications/rashi1-p8-rashi-small.gif
   tags:
   - self-assembly
   - localization
-  _cache: 399e7ef3ba77f2d4afd1f310c147ee7c744845c50eff42844fbf66f4975895ae
+  _cache: e6d058ebe1bbc0bc03667d35b7d0909fbc6c0cf3909df161adc381c0ac5efcb5
   cited_by: 0
 - id: 10.1002/aisy.202501218
   title: "Human\u2010in\u2010the\u2010Loop Swarms: A Bionic Swarm Approach to Real\u2010\
@@ -74,10 +96,11 @@
   hidden: false
   auto: false
   preprint: false
+  image: /images/publications/aisy70454-fig-0001-m.jpg
   tags:
   - swarm robotics
   - human-in-the-loop
-  _cache: b3dd1573fb12998fbff360b3734c33825551ec096d135c4b829805cc0e3a5ab7
+  _cache: 08bf92e95172b5b411ef63e537539942a65c45979ee4b04af1e2296817abc92e
   cited_by: 0
 - id: 10.1016/j.ohx.2026.e00833
   title: 'TinZr: A compact wireless ESP32-C3 platform for multi-modal physiological
@@ -263,46 +286,10 @@
   publisher: OSF
   date: '2026-01-01'
   link: https://doi.org/hcw3bs
-  hidden: false
+  hidden: true
   auto: true
   preprint: true
-  _cache: ab89a261d9cc5e7ff2e936517301a2b2b5a97130d924cd55811e15637f31ec7d
-  cited_by: 0
-- id: 10.48550/arxiv.2606.06189
-  title: A Swarm Approach to Public Transit Using On-demand Routing in a Slime-Mold-Inspired
-    Framework
-  authors:
-  - Lindsay Burke
-  - Maxfield Comstock
-  - Jason Graham
-  - Ruth Malenda
-  - Simon Garnier
-  - Petras Swissler
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hctw25
-  hidden: false
-  auto: true
-  preprint: true
-  _cache: 2acdb7ab9c3a9223f88d27c152efda349cf54a9035e8506461c62f89efba2485
-  cited_by: 1
-- id: 10.48550/arxiv.2607.01462
-  title: Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
-    and Energy Constraints
-  authors:
-  - Pranay KC
-  - Amin Taghieh
-  - Maria Angel Palacios
-  - Mohammadali Rashidioun
-  - Petras Swissler
-  - SangWoo Park
-  publisher: arXiv
-  date: '2026-01-01'
-  link: https://doi.org/hcw3bt
-  hidden: false
-  auto: true
-  preprint: true
-  _cache: cae80a23b5b54c7d5b769e0c2b6d4b03b40bc29cf6327806ad70f26a8a214f08
+  _cache: d34ba5151dcde8d07b3a027054acae2dc6e45a36df08ef2949dfda8ea81d96bf
   cited_by: 0
 - id: 10.48550/arxiv.2609.20965
   title: 'AeRove: A Compact Bimodal Aerial-Terrestrial Drone with Rapid Bistable Reconfiguration
@@ -316,5 +303,8 @@
   hidden: false
   auto: true
   preprint: true
-  _cache: ef5535e131b419181d5b5e6b0316091e05454aab42c43cb4c69b87f30af66181
+  image: /images/publications/aerove.png
+  tags:
+  - Preprint
+  _cache: 4c1d317862478723f127f6307fc8f59ec93b7f0a1a1dfba3e15339d68190c36a
   cited_by: 0

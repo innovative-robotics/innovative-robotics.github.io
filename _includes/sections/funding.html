@@ -5,7 +5,14 @@
     {%- if s.text -%}<p class="section-lead">{{ s.text }}</p>{%- endif -%}
     <div class="logo-row">
       {%- for f in site.data.funding -%}
-        <a href="{{ f.link }}" title="{{ f.name }}"><img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy"></a>
+        <div class="sponsor">
+          <a href="{{ f.link }}" title="{{ f.name }}"><img src="{{ f.logo | relative_url }}" alt="{{ f.name }}" loading="lazy"></a>
+          {%- if f.awards and f.awards.size > 0 -%}
+            <ul class="award-list" aria-label="{{ f.name }} award numbers">
+              {%- for a in f.awards -%}<li>Award {{ a }}</li>{%- endfor -%}
+            </ul>
+          {%- endif -%}
+        </div>
       {%- endfor -%}
     </div>
   </div>

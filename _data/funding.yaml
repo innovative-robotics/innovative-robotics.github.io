@@ -1,4 +1,6 @@
 # Sponsor logos shown in the Funding section.
+# awards: (optional) a list of award numbers shown under the logo,
+#         e.g. awards: ["CMMI-2345678"]. Never include dollar amounts.
 - name: National Science Foundation
   logo: images/logo_nsf.png
   link: https://www.nsf.gov/

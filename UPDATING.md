@@ -127,6 +127,16 @@ Add the YouTube code (the part after `v=` in the address) to `_data/videos.yaml`
 Add a block at the top of `_data/news.yaml` with a `title`, `link`, and
 optionally `source` and `date` (like `2026-12-10`).
 
+### Funding award numbers
+To list award numbers under a sponsor's logo, add them to that sponsor in
+`_data/funding.yaml` (Pages CMS: **Funding**, then **Award numbers**):
+```yaml
+- name: National Science Foundation
+  awards:
+    - CMMI-2345678
+```
+Leave out dollar amounts.
+
 ### Hide, show, or reorder a section
 In `_data/sections.yaml`, set `hidden: true` to hide a section, or move its
 whole block up or down to reorder. The "Open Positions" section is already

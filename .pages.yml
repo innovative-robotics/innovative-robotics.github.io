@@ -165,3 +165,4 @@ content:
       - { name: name, type: string, required: true }
       - { name: logo, type: image }
       - { name: link, label: URL, type: string }
+      - { name: awards, label: "Award numbers (optional, one per line; no dollar amounts)", type: string, list: true }

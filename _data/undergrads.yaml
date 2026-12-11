@@ -1,112 +1,108 @@
-# ---------------------------------------------------------------------------
-# HIGHLIGHTED UNDERGRADUATE STUDENTS
-#
-# Shown as a scrolling list of cards under the team.
-#   name:       full name
-#   years:      e.g. "2023–2026", or "2024–present" for current students
-#   highlights: a list of accomplishments, one per line
-#   now:        (optional) where they went after graduating
-# ---------------------------------------------------------------------------
-
-- name: Dasha Nabokova
+- name: "Dasha Nabokova "
   years: 2026–present
   highlights:
-  - NJIT Undergraduate Research and Innovation Spring Research Grant
+    - NJIT Undergraduate Research and Innovation Spring Research Grant
 - name: Caleb Polillio
   years: 2024–present
   highlights:
-  - 'Lead author: AeRove, a hybrid aerial-terrestrial drone for pipeline inspection (IROS 2026 workshop
-    paper)'
-  - NJIT Undergraduate Research and Innovation Spring Research Grant
-  - Dean's Undergraduate Conference Travel Grant
-  - Third place, 2026 Dana Knox Research Showcase
+    - >-
+      Lead author: AeRove, a hybrid aerial-terrestrial drone for pipeline
+      inspection (IROS 2026 workshop paper)
+    - NJIT Undergraduate Research and Innovation Spring Research Grant
+    - Dean's Undergraduate Conference Travel Grant
+    - Third place, 2026 Dana Knox Research Showcase
 - name: Nidhi Sakpal
   years: 2024–present
   highlights:
-  - NJIT Honors Summer Research Institute 2026
-  - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
+    - NJIT Honors Summer Research Institute 2026
+    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
 - name: Pranay KC
   years: 2023–present
   highlights:
-  - 'Lead author: "Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy
-    Constraints" (IISE 2026)'
+    - >-
+      Lead author: "Optimal Reconfiguration of Distributed Battery Networks
+      Under Connectivity and Energy Constraints" (IISE 2026)
 - name: Tatiana Mejia
   years: 2023–present
   highlights:
-  - PI of a winning NASA L'SPACE proposal
-  - Winner, NJIT ASME Shark Tank
+    - PI of a winning NASA L'SPACE proposal
+    - Winner, NJIT ASME Shark Tank
 - name: Lindsay Burke
   years: 2023–2026
   highlights:
-  - 'Author: "Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in Cooperative Multi-Agent
-    Systems using Frequency Sweeps" (IROS 2026)'
-  - Department of Energy Computational Science Graduate Fellowship
-  - Department of Defense SMART Fellowship
-  - NJIT Undergraduate Research and Innovation Summer Research Fellowship (2025)
-  - HSRI 2024 Summer Research Fellowship
-  - Finalist, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - >-
+      Author: "Acoustic Ellipses: Bio-Inspired Omnidirectional Echolocation in
+      Cooperative Multi-Agent Systems using Frequency Sweeps" (IROS 2026)
+    - Department of Energy Computational Science Graduate Fellowship
+    - Department of Defense SMART Fellowship
+    - >-
+      NJIT Undergraduate Research and Innovation Summer Research Fellowship
+      (2025)
+    - HSRI 2024 Summer Research Fellowship
+    - Finalist, NJIT Undergraduate Research and Innovation Award (Spring 2024)
   now: PhD student at the University of Michigan
 - name: Renzo Rey
-  years: '2025'
+  years: "2025"
   highlights:
-  - McNair Summer 2026 Fellowship
+    - McNair Summer 2026 Fellowship
 - name: Nicholas Sahu
   years: 2023–2025
   highlights:
-  - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
-  - Winner, NJIT Undergraduate Research and Innovation Award
+    - NJIT Undergraduate Research and Innovation 2025 Summer Research Fellowship
+    - Winner, NJIT Undergraduate Research and Innovation Award
 - name: Diya Pottangadi
   years: 2024–2025
   highlights:
-  - HSRI 2025 Summer Research Fellowship
-  - 1st place, Albert Dorman Honors College Interdisciplinary Research Forum
+    - HSRI 2025 Summer Research Fellowship
+    - 1st place, Albert Dorman Honors College Interdisciplinary Research Forum
 - name: Luke Shen
-  years: '2024'
+  years: "2024"
   highlights:
-  - HSRI 2024 Summer Research Fellowship
+    - HSRI 2024 Summer Research Fellowship
 - name: Oscar Zamora
-  years: '2024'
+  years: "2024"
   highlights:
-  - McNair Summer 2024 Fellowship
+    - McNair Summer 2024 Fellowship
   now: PhD student at NJIT
 - name: Aaron Silberberg
-  years: '2024'
+  years: "2024"
   highlights:
-  - Independent study (Spring 2024)
+    - Independent study (Spring 2024)
   now: Mechanical Engineer at Abramson Engineering
 - name: Raaid Kabir
   years: 2023–2024
   highlights:
-  - 'Author: "Human-in-the-Loop Swarms: A Bionic Swarm Approach to Real-World Soil Mapping" (Advanced
-    Intelligent Systems)'
-  - Newark College of Engineering Outstanding Senior Award
+    - >-
+      Author: "Human-in-the-Loop Swarms: A Bionic Swarm Approach to Real-World
+      Soil Mapping" (Advanced Intelligent Systems)
+    - Newark College of Engineering Outstanding Senior Award
   now: Embedded Flight Software Engineer at Blue Origin
 - name: Matheus Luiz Cardoso
-  years: '2023'
+  years: "2023"
   highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
   now: R&D Engineer at Boston Scientific
 - name: Roberto Torres
   years: 2022–2023
   highlights:
-  - NJIT Undergraduate Research and Innovation Summer Fellowship
+    - NJIT Undergraduate Research and Innovation Summer Fellowship
   now: PhD student in this lab
 - name: Kevin Navarro
   years: 2022–2025
   highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  - NSF GS-LSAMP Fellowship
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - NSF GS-LSAMP Fellowship
 - name: Victoria Almeyda
   years: 2022–2024
   highlights:
-  - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
-  - NSF GS-LSAMP Fellowship
+    - Winner, NJIT Undergraduate Research and Innovation Award (Spring 2024)
+    - NSF GS-LSAMP Fellowship
   now: Laboratory Assistant at NJIT
 - name: Aziz Mili
-  years: '2023'
+  years: "2023"
   highlights:
-  - Foreign exchange research internship
+    - Foreign exchange research internship
 - name: Arick Iglesias
   years: 2022–2023
   highlights:
-  - Finalist, NJIT Undergraduate Research and Innovation Award
+    - Finalist, NJIT Undergraduate Research and Innovation Award

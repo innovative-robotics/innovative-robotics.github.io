@@ -6,6 +6,12 @@
       {%- endfor -%}
     </div>
     <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }} &middot; New Jersey Institute of Technology</p>
+    {%- assign site_updated = site.data.site_updated.date | default: site.time -%}
+    {%- assign pubs_refreshed = site.data.publications_refreshed.date -%}
+    <p class="footer-small footer-dates">
+      Site last updated {{ site_updated | date: '%B %-d, %Y' }}
+      {%- if pubs_refreshed %} &middot; Publications last refreshed {{ pubs_refreshed | date: '%B %-d, %Y' }}{% endif %}
+    </p>
     <p class="footer-small"><a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a></p>
   </div>
 </footer>

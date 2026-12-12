@@ -14,14 +14,18 @@ import json
 import os
 import re
 import sys
+from datetime import datetime
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PEOPLE = os.path.join(ROOT, "_data", "people.yaml")
 OUTPUT = os.path.join(ROOT, "_data", "person_publications.yaml")
+# Holds the date of the last successful refresh, shown in the site footer.
+REFRESHED = os.path.join(ROOT, "_data", "publications_refreshed.yaml")
 ENDPOINT = "https://api.openalex.org/works"
 HOW_MANY = 3
 FIELDS = "id,doi,display_name,publication_year,publication_date,cited_by_count,primary_location"
@@ -106,6 +110,14 @@ def main():
         file.write("# A person appears here once their ORCID is in _data/people.yaml (see UPDATING.md)\n\n")
         yaml.safe_dump(results, file, sort_keys=False, allow_unicode=True)
     print(f"Wrote {len(results)} people ({failures} lookups failed)")
+
+    # Only move the footer's "publications refreshed" date when at least one
+    # lookup actually worked, so a total OpenAlex outage doesn't claim freshness.
+    if len(results) > failures:
+        today = datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+        with open(REFRESHED, "w", encoding="utf8") as file:
+            file.write("# DO NOT EDIT: set by person-pubs/fetch.py after each publication refresh\n")
+            file.write(f"date: '{today}'\n")
     return 0
 
 

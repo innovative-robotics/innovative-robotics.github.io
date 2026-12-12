@@ -148,6 +148,16 @@ Text fields understand Markdown: `**bold**`, `*italic*`,
 In YAML, keep the indentation the same as the lines around it; if a line
 contains a colon followed by a space, wrap the text in quotes.
 
+### Dates in the footer
+The footer shows two dates, both set automatically. Nothing to edit:
+- **Site last updated** moves to today whenever you change anything on the
+  site (a Pages CMS edit, an upload, a merged pull request). The
+  **Site Updated** GitHub Action writes it to `_data/site_updated.yaml`.
+  The weekly publication refreshes don't count as an update.
+- **Publications last refreshed** is the last time the **Person Publications**
+  action fetched everyone's papers from OpenAlex (every Monday). It's stored
+  in `_data/publications_refreshed.yaml`.
+
 ## If something breaks
 If the site stops updating after an edit, it's almost always a YAML
 indentation mistake. Open the **Actions** tab on GitHub to see the failed build

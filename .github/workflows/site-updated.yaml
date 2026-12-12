@@ -1,0 +1,57 @@
+name: Site Updated
+
+# Records today's date in _data/site_updated.yaml whenever a person changes the
+# site (a Pages CMS edit, an upload, a merged pull request). The footer shows it
+# as "Site last updated". The weekly publication refreshes don't count: they
+# only touch generated files, and commits made by GitHub Actions never start
+# this workflow.
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "_data/site_updated.yaml"
+      - "_data/citations.yaml"
+      - "_data/person_publications.yaml"
+      - "_data/publications_refreshed.yaml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-updated
+  cancel-in-progress: false
+
+jobs:
+  stamp:
+    name: Record update date
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Write today's date
+        run: |
+          today=$(TZ=America/New_York date +%Y-%m-%d)
+          if grep -q "date: '$today'" _data/site_updated.yaml 2>/dev/null; then
+            echo "Already stamped today"; exit 0
+          fi
+          {
+            echo "# DO NOT EDIT: set by the Site Updated GitHub Action whenever someone changes the site"
+            echo "date: '$today'"
+          } > _data/site_updated.yaml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add _data/site_updated.yaml
+          git commit -m "Record site update date"
+          # Someone may push again while this runs (e.g. two quick CMS edits):
+          # replay the stamp on top of their change and try again.
+          for attempt in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 5))
+            git pull --rebase origin main
+          done
+          exit 1

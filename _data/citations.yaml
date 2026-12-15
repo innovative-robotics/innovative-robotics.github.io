@@ -222,7 +222,7 @@
   - robot mechanisms
   - bio-inspired
   _cache: d892de9bf90feec1fbf6e8b551930871fb54e04d5b8dd9c9c8b747ac5b60ca8b
-  cited_by: 68
+  cited_by: 67
 - id: 10.1109/ICRA.2018.8463146
   title: 'FireAnt: A Modular Robot with Full-Body Continuous Docks'
   authors:
@@ -251,7 +251,7 @@
   - robot mechanisms
   - bio-inspired
   _cache: 5547e3d8949054820d3a05a7eb9b87d78ffc68ae56ddeba07248435c49376bd3
-  cited_by: 44
+  cited_by: 45
 - id: 10.1007/978-3-030-92790-5_28
   title: 'ReactiveBuild: Environment-Adaptive Self-Assembly of Amorphous Structures'
   authors:
@@ -276,7 +276,7 @@
   - robot algorithm
   - bio-inspired
   _cache: 051b8d8361edc96b984dd49e8525c7a5a194d8e5b8c01c0f9e2be49dbfd81feb
-  cited_by: 12
+  cited_by: 10
 - id: 10.17605/osf.io/vc6xw
   title: SPARC
   authors:
@@ -307,4 +307,21 @@
   tags:
   - Preprint
   _cache: 4c1d317862478723f127f6307fc8f59ec93b7f0a1a1dfba3e15339d68190c36a
+  cited_by: 0
+- id: 10.48550/arxiv.2607.01462
+  title: Optimal Reconfiguration of Distributed Battery Networks Under Connectivity
+    and Energy Constraints
+  authors:
+  - Pranay KC
+  - Amin Taghieh
+  - Maria Angel Palacios
+  - Mohammadali Rashidioun
+  - Petras Swissler
+  - SangWoo Park
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hcw3bt
+  auto: true
+  preprint: true
+  _cache: 487da9006b5478b25caca4f3a6a5610d11fe8075fda2f0a1403f91bb81880bcc
   cited_by: 0

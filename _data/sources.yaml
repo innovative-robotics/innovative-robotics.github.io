@@ -191,3 +191,8 @@
   image: /images/publications/aerove.png
   tags:
     - Preprint
+
+- id: 10.48550/arxiv.2607.01462
+  title: "Optimal Reconfiguration of Distributed Battery Networks Under Connectivity and Energy Constraints"
+  auto: true
+  preprint: true
